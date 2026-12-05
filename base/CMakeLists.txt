@@ -138,11 +138,13 @@ target_link_libraries(IpponboardUi
 target_precompile_headers(IpponboardUi
     PRIVATE "$<$<COMPILE_LANGUAGE:CXX>:${PCH_HEADER_WIDGETS}>")
 
-if(WIN32)
-    set(OUTPUT_DIR ${ROOT_DIR}/_bin/Ipponboard-Release)
-    set(OUTPUT_DIR_DEBUG ${ROOT_DIR}/_bin/Ipponboard-Debug)
+if(MSVC)
+    set(OUTPUT_DIR "${ROOT_DIR}/_bin/Ipponboard-$<CONFIG>")
 else()
-    set(OUTPUT_DIR ${ROOT_DIR}/_bin/Ipponboard-${CMAKE_BUILD_TYPE})
+    set(OUTPUT_DIR "${ROOT_DIR}/_bin/Ipponboard-${CMAKE_BUILD_TYPE}")
+    if(IS_MULTI_CONFIG)
+        string(APPEND OUTPUT_DIR "/$<CONFIG>")
+    endif()
     message(STATUS "Using: OUTPUT_DIR = ${OUTPUT_DIR} (${APP_NAME})")
 endif()
 
@@ -159,17 +161,14 @@ else()
     add_executable(${APP_NAME} WIN32 Main.cpp ${OTHER})
 endif()
 set_property(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} PROPERTY VS_STARTUP_PROJECT ${APP_NAME})
+set_target_properties(${APP_NAME} PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${OUTPUT_DIR}")
 
 if(MSVC)
     set_target_properties(${APP_NAME} PROPERTIES
-        RUNTIME_OUTPUT_DIRECTORY_DEBUG ${OUTPUT_DIR_DEBUG}
-        RUNTIME_OUTPUT_DIRECTORY_RELEASE ${OUTPUT_DIR}
         COMPILE_FLAGS "/MP /W4"
         CMAKE_SUPPRESS_REGENERATION true
     )
     target_compile_definitions(${APP_NAME} PRIVATE _SILENCE_STDEXT_ARR_ITERS_DEPRECATION_WARNING)
-else()
-    set_target_properties(${APP_NAME} PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${OUTPUT_DIR})
 endif()
 
 target_link_libraries(${APP_NAME}
@@ -194,12 +193,6 @@ if(APPLE)
         COMMAND ${CMAKE_COMMAND} -E copy_directory "${CMAKE_CURRENT_SOURCE_DIR}/sounds" "${APP_RESOURCE_DIR}/sounds"
         COMMAND ${CMAKE_COMMAND} -E copy_directory "${ROOT_DIR}/doc/licenses" "${APP_RESOURCE_DIR}/licenses"
     )
-
-    add_custom_command(TARGET ${APP_NAME} POST_BUILD
-        COMMAND ${CMAKE_COMMAND} -E make_directory "${APP_RESOURCE_DIR}/lang"
-        COMMAND ${QT_LRELEASE_EXECUTABLE} -compress -silent ${ROOT_DIR}/i18n/de.ts -qm ${APP_RESOURCE_DIR}/lang/de.qm
-        COMMAND ${QT_LRELEASE_EXECUTABLE} -compress -silent ${ROOT_DIR}/i18n/nl.ts -qm ${APP_RESOURCE_DIR}/lang/nl.qm
-    )
 else()
     # Copy data files
     add_custom_command(TARGET ${APP_NAME} POST_BUILD
@@ -211,14 +204,29 @@ else()
         COMMAND ${CMAKE_COMMAND} -E copy_directory "${CMAKE_CURRENT_SOURCE_DIR}/sounds" "$<TARGET_FILE_DIR:${APP_NAME}>/sounds"
         COMMAND ${CMAKE_COMMAND} -E copy_directory "${ROOT_DIR}/doc/licenses" "$<TARGET_FILE_DIR:${APP_NAME}>/licenses"
     )
-
-    # Compile and copy translation files
-    add_custom_command(TARGET ${APP_NAME} POST_BUILD
-        COMMAND ${CMAKE_COMMAND} -E make_directory "$<TARGET_FILE_DIR:${APP_NAME}>/lang"
-        COMMAND ${QT_LRELEASE_EXECUTABLE} -compress -silent ${ROOT_DIR}/i18n/de.ts -qm $<TARGET_FILE_DIR:${APP_NAME}>/lang/de.qm
-        COMMAND ${QT_LRELEASE_EXECUTABLE} -compress -silent ${ROOT_DIR}/i18n/nl.ts -qm $<TARGET_FILE_DIR:${APP_NAME}>/lang/nl.qm
-    )
 endif()
+
+# Custom command outputs must use paths without target-dependent expressions.
+set(TRANSLATION_DIR "${OUTPUT_DIR}/lang")
+if(APPLE)
+    set(TRANSLATION_DIR "${OUTPUT_DIR}/${APP_NAME}.app/Contents/Resources/lang")
+endif()
+
+foreach(language IN ITEMS de nl)
+    set(ts_file "${ROOT_DIR}/i18n/${language}.ts")
+    set(qm_file "${TRANSLATION_DIR}/${language}.qm")
+    add_custom_command(
+        OUTPUT "${qm_file}"
+        COMMAND ${CMAKE_COMMAND} -E make_directory "${TRANSLATION_DIR}"
+        COMMAND "${QT_LRELEASE_EXECUTABLE}" -compress -silent "${ts_file}" -qm "${qm_file}"
+        DEPENDS "${ts_file}" "${QT_LRELEASE_EXECUTABLE}"
+        COMMENT "Compiling the ${language} translation"
+        VERBATIM
+    )
+    list(APPEND TRANSLATION_OUTPUTS "${qm_file}")
+endforeach()
+add_custom_target(IpponboardTranslations DEPENDS ${TRANSLATION_OUTPUTS})
+add_dependencies(${APP_NAME} IpponboardTranslations)
 
 if(MSVC)
     target_link_libraries(${APP_NAME} PRIVATE Qt6::Core Qt6::Widgets Qt6::PrintSupport Qt6::Multimedia Qt6::Network)

@@ -269,7 +269,15 @@ function Switch-Config {
 }
 
 function Translate-Resources {
-    & .\scripts\translate.cmd
+    & .\scripts\translate.cmd --edit-only
+    if ($LASTEXITCODE -ne 0) { return $false }
+
+    if (-not (Test-Path -LiteralPath "$BUILD_DIR\CMakeCache.txt")) {
+        Create-Makefiles
+        if ($LASTEXITCODE -ne 0) { return $false }
+    }
+
+    cmake --build "$BUILD_DIR" --config $CONFIG --target IpponboardTranslations
     return ($LASTEXITCODE -eq 0)
 }
 
