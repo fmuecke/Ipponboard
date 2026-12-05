@@ -1,8 +1,9 @@
 cmake_minimum_required(VERSION 3.28)
 
-project(Ipponboard-Main VERSION 2.2.0 LANGUAGES CXX)
+project(Ipponboard-Main VERSION 3.0.0 LANGUAGES CXX)
 
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
+include(CheckIpponboardVersion)
 
 # Export compile commands for Clang/clangd tooling.
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)

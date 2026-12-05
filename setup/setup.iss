@@ -13,7 +13,11 @@
   #define MyAppVersion "0.0.0.0"
 #endif
 
-#define MySimpleAppVersion SimpleVersion(MyAppVersion)
+#if Pos("-", MyAppVersion) > 0
+  #define MySimpleAppVersion MyAppVersion
+#else
+  #define MySimpleAppVersion SimpleVersion(MyAppVersion)
+#endif
 
 #pragma message "*** Version info ***
 #pragma message "Detailed version info: " + MyAppVersion

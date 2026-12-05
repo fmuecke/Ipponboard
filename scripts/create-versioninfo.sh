@@ -16,10 +16,10 @@ fi
 echo "Using: BASE_DIR=$BASE_DIR"
 
 # --> CHANGE VERSION HERE:
-VER1=2
-VER2=4
-VER3=2
-TAG=""
+VER1=3
+VER2=0
+VER3=0
+DISPLAY_VERSION="3.0-preview"
 # that's it. <--
 
 REV=$(git log -1 --format=%h)
@@ -63,11 +63,7 @@ echo "-> writing version info template: v=$IPPONBOARD_VERSION"
   echo "  const char* const CopyrightYear = \"${REV_DATE:0:4}\";"
   echo "  const char* const VersionStrShort = \"$VER1.$VER2.$VER3\";"
   echo "  const char* const VersionStrFull = \"$VER1.$VER2.$VER3.$VER4\";"
-  if [ -z "$TAG" ]; then
-    echo "  const char* const VersionStr = \"$VER1.$VER2.$VER3\";"
-  else
-    echo "  const char* const VersionStr = \"$VER1.$VER2.$VER3-$TAG\";"
-  fi
+  echo "  const char* const VersionStr = \"$DISPLAY_VERSION\";"
   echo "}"
   echo "#endif  // BASE__VERSIONINFO_H_"
 } > "$FILENAME_NO_EXT.tmp"
@@ -113,11 +109,7 @@ RC_FILE="$BASE_DIR/Ipponboard.rc"
   echo "            VALUE \"LegalCopyright\", \"Copyright (C) 2010-${REV_DATE:0:4} Florian Muecke\""
   echo "            VALUE \"OriginalFilename\", \"Ipponboard.exe\""
   echo "            VALUE \"ProductName\", \"Ipponboard\""
-  if [ -z "$TAG" ]; then
-    echo "            VALUE \"ProductVersion\", \"$VER1.$VER2.$VER3\""
-  else
-    echo "            VALUE \"ProductVersion\", \"$VER1.$VER2.$VER3-$TAG\""
-  fi
+  echo "            VALUE \"ProductVersion\", \"$DISPLAY_VERSION\""
   echo "        END"
   echo "    END"
   echo "    BLOCK \"VarFileInfo\""
