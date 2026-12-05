@@ -2,9 +2,9 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="de_DE" sourcelanguage="en_US">
 <context>
-    <name>AddFighterDlg</name>
+    <name>AddAthleteDlg</name>
     <message>
-        <source>Add Fighter</source>
+        <source>Add Athlete</source>
         <translation>Kämpfer hinzufügen</translation>
     </message>
     <message>
@@ -18,6 +18,91 @@
     <message>
         <source>Last name</source>
         <translation>Nachname</translation>
+    </message>
+    <message>
+        <source>Weight</source>
+        <translation>Gewicht</translation>
+    </message>
+</context>
+<context>
+    <name>AthleteManagerDlg</name>
+    <message>
+        <source>&amp;Add</source>
+        <translation>&amp;Hinzufügen</translation>
+    </message>
+    <message>
+        <source>&amp;Import</source>
+        <translation>&amp;Importieren</translation>
+    </message>
+    <message>
+        <source>&amp;Remove</source>
+        <translation>Entfe&amp;rnen</translation>
+    </message>
+    <message>
+        <source>Add a new athlete</source>
+        <translation>Neuen Kämpfer hinzufügen</translation>
+    </message>
+    <message>
+        <source>CSV files (*.csv);;Text files (*.txt)</source>
+        <translation>CSV-Dateien (*.csv);;Textdateien (*.txt)</translation>
+    </message>
+    <message>
+        <source>Club/Team</source>
+        <translation>Verein/Mannschaft</translation>
+    </message>
+    <message>
+        <source>E&amp;xport</source>
+        <translation>E&amp;xportieren</translation>
+    </message>
+    <message>
+        <source>Export athletes</source>
+        <translation>Kämpfer exportieren</translation>
+    </message>
+    <message>
+        <source>First Name</source>
+        <translation>Vorname</translation>
+    </message>
+    <message>
+        <source>Import athletes</source>
+        <translation>Kämpfer importieren</translation>
+    </message>
+    <message>
+        <source>Invalid format. Please correct your input.</source>
+        <translation>Ungültiges Format. Bitte Eingaben korrigieren.</translation>
+    </message>
+    <message>
+        <source>Last Name</source>
+        <translation>Nachname</translation>
+    </message>
+    <message>
+        <source>Manage Athletes</source>
+        <translation>Kämpfer verwalten</translation>
+    </message>
+    <message>
+        <source>Name CSV file to store athletes in</source>
+        <translation>CSV-Datei angeben, in der die Kämpfer gespeichert werden sollen</translation>
+    </message>
+    <message>
+        <source>Remove the currently selected weight class</source>
+        <translation>Entfernt die gerade ausgewählte Kategorie</translation>
+    </message>
+    <message>
+        <source>Select CSV file with athletes</source>
+        <translation>CSV-Datei mit Kämpfern auswählen</translation>
+    </message>
+    <message>
+        <source>Settings for import/export</source>
+        <translation>Einstellungen für Im-/Export</translation>
+    </message>
+    <message>
+        <source>Specify import/export format</source>
+        <translation>Format für Im-/Export festlegen</translation>
+    </message>
+    <message>
+        <source>Use valid specifiers and some kind of separator (;,:|/ etc.)
+Valid specifiers are: %1</source>
+        <translation>Bitte gültige Spezifiatoren und beliebige Separatoren (;,:|/ etc.) verwenden.
+Mögliche Spezifikatorens sind: %1</translation>
     </message>
     <message>
         <source>Weight</source>
@@ -84,70 +169,30 @@
     </message>
 </context>
 <context>
-    <name>DonationLabel</name>
+    <name>CompetitionModel</name>
     <message>
-        <source>Best score board ever!</source>
-        <translation>Bestes Anzeigeprogramm überhaupt!</translation>
+        <source>Firstname Lastname</source>
+        <translation>Vorname Nachname</translation>
     </message>
     <message>
-        <source>Buy them a coffee</source>
-        <translation>Spendiere einen Kaffee</translation>
+        <source>Remaining</source>
+        <translation>Restzeit</translation>
     </message>
     <message>
-        <source>Contribute</source>
-        <translation>Beitragen</translation>
+        <source>Score</source>
+        <translation>UB</translation>
     </message>
     <message>
-        <source>Donate a beer (or two)</source>
-        <translation>Bier (oder zwei) springen lassen</translation>
+        <source>Time</source>
+        <translation>Zeit</translation>
     </message>
     <message>
-        <source>Help keep Ipponboard going</source>
-        <translation>Hilf, Ipponboard am Leben zu halten</translation>
+        <source>Weight</source>
+        <translation>Gewicht</translation>
     </message>
     <message>
-        <source>I really love Ipponboard!</source>
-        <translation>Ipponboard ist einfach geil!</translation>
-    </message>
-    <message>
-        <source>I want more features!</source>
-        <translation>Ich brauche mehr Funktionen!</translation>
-    </message>
-    <message>
-        <source>Ipponboard is awesome!</source>
-        <translation>Ipponboard ist mega!</translation>
-    </message>
-    <message>
-        <source>Ipponboard really saves my day</source>
-        <translation>Ipponboard rettet meinen Tag</translation>
-    </message>
-    <message>
-        <source>Ipponboard rocks!</source>
-        <translation>Ipponboard rockt!</translation>
-    </message>
-    <message>
-        <source>Please fix this bug...</source>
-        <translation>Bitte behebe diesen Fehler...</translation>
-    </message>
-    <message>
-        <source>Show appreciation and donate a buck</source>
-        <translation>Zeig&apos; Anerkennung und spendier ein paar Euro</translation>
-    </message>
-    <message>
-        <source>Support future development</source>
-        <translation>Weiterentwicklung unterstützen</translation>
-    </message>
-    <message>
-        <source>Thanks for the great work</source>
-        <translation>Danke für die tolle Arbeit</translation>
-    </message>
-    <message>
-        <source>Thanks for your work</source>
-        <translation>Danke für deine Arbeit</translation>
-    </message>
-    <message>
-        <source>Treat them to a pizza</source>
-        <translation>Spendiere eine Pizza</translation>
+        <source>Won</source>
+        <translation>Sieg</translation>
     </message>
 </context>
 <context>
@@ -238,99 +283,81 @@
     </message>
 </context>
 <context>
-    <name>AthleteManagerDlg</name>
+    <name>DonationLabel</name>
     <message>
-        <source>&amp;Add</source>
-        <translation>&amp;Hinzufügen</translation>
+        <source>Best score board ever!</source>
+        <translation>Bestes Anzeigeprogramm überhaupt!</translation>
     </message>
     <message>
-        <source>&amp;Import</source>
-        <translation>&amp;Importieren</translation>
+        <source>Buy them a coffee</source>
+        <translation>Spendiere einen Kaffee</translation>
     </message>
     <message>
-        <source>&amp;Remove</source>
-        <translation>Entfe&amp;rnen</translation>
+        <source>Contribute</source>
+        <translation>Beitragen</translation>
     </message>
     <message>
-        <source>Add a new athlete</source>
-        <translation>Neuen Kämpfer hinzufügen</translation>
+        <source>Donate a beer (or two)</source>
+        <translation>Bier (oder zwei) springen lassen</translation>
     </message>
     <message>
-        <source>CSV files (*.csv);;Text files (*.txt)</source>
-        <translation>CSV-Dateien (*.csv);;Textdateien (*.txt)</translation>
+        <source>Help keep Ipponboard going</source>
+        <translation>Hilf, Ipponboard am Leben zu halten</translation>
     </message>
     <message>
-        <source>Club/Team</source>
-        <translation>Verein/Mannschaft</translation>
+        <source>I really love Ipponboard!</source>
+        <translation>Ipponboard ist einfach geil!</translation>
     </message>
     <message>
-        <source>E&amp;xport</source>
-        <translation>E&amp;xportieren</translation>
+        <source>I want more features!</source>
+        <translation>Ich brauche mehr Funktionen!</translation>
     </message>
     <message>
-        <source>Export fighters</source>
-        <translation>Kämpfer exportieren</translation>
+        <source>Ipponboard is awesome!</source>
+        <translation>Ipponboard ist mega!</translation>
     </message>
     <message>
-        <source>First Name</source>
-        <translation>Vorname</translation>
+        <source>Ipponboard really saves my day</source>
+        <translation>Ipponboard rettet meinen Tag</translation>
     </message>
     <message>
-        <source>Import fighters</source>
-        <translation>Kämpfer importieren</translation>
+        <source>Ipponboard rocks!</source>
+        <translation>Ipponboard rockt!</translation>
     </message>
     <message>
-        <source>Invalid format. Please correct your input.</source>
-        <translation>Ungültiges Format. Bitte Eingaben korrigieren.</translation>
+        <source>Please fix this bug...</source>
+        <translation>Bitte behebe diesen Fehler...</translation>
     </message>
     <message>
-        <source>Last Name</source>
-        <translation>Nachname</translation>
+        <source>Show appreciation and donate a buck</source>
+        <translation>Zeig&apos; Anerkennung und spendier ein paar Euro</translation>
     </message>
     <message>
-        <source>Manage Fighters</source>
-        <translation>Kämpfer verwalten</translation>
+        <source>Support future development</source>
+        <translation>Weiterentwicklung unterstützen</translation>
     </message>
     <message>
-        <source>Name CSV file to store fighters in</source>
-        <translation>CSV-Datei angeben, in denen die Kämpferdaten gespeichert werden sollen</translation>
+        <source>Thanks for the great work</source>
+        <translation>Danke für die tolle Arbeit</translation>
     </message>
     <message>
-        <source>Remove the currently selected weight class</source>
-        <translation>Entfernt die gerade ausgewählte Kategorie</translation>
+        <source>Thanks for your work</source>
+        <translation>Danke für deine Arbeit</translation>
     </message>
     <message>
-        <source>Select CSV file with fighters</source>
-        <translation>CSV-Datei mit Kämpferdaten auswählen</translation>
-    </message>
-    <message>
-        <source>Settings for import/export</source>
-        <translation>Einstellungen für Im-/Export</translation>
-    </message>
-    <message>
-        <source>Specify import/export format</source>
-        <translation>Format für Im-/Export festlegen</translation>
-    </message>
-    <message>
-        <source>Use valid specifiers and some kind of separator (;,:|/ etc.)
-Valid specifiers are: %1</source>
-        <translation>Bitte gültige Spezifiatoren und beliebige Separatoren (;,:|/ etc.) verwenden.
-Mögliche Spezifikatorens sind: %1</translation>
-    </message>
-    <message>
-        <source>Weight</source>
-        <translation>Gewicht</translation>
+        <source>Treat them to a pizza</source>
+        <translation>Spendiere eine Pizza</translation>
     </message>
 </context>
 <context>
     <name>Ipponboard::Controller</name>
     <message>
-        <source>First</source>
-        <translation>Erster</translation>
+        <source>Side A</source>
+        <translation>Seite A</translation>
     </message>
     <message>
-        <source>Second</source>
-        <translation>Zweiter</translation>
+        <source>Side B</source>
+        <translation>Seite B</translation>
     </message>
 </context>
 <context>
@@ -380,10 +407,6 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Diagnose angehalten.</translation>
     </message>
     <message>
-        <source>FIRST FIGHTER</source>
-        <translation>ERSTER KÄMPFER</translation>
-    </message>
-    <message>
         <source>Gamepad not ready for diagnostics.</source>
         <translation>Gamepad ist für Diagnose nicht bereit.</translation>
     </message>
@@ -416,7 +439,7 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Neutral</translation>
     </message>
     <message>
-        <source>Next fight</source>
+        <source>Next contest</source>
         <translation>Nächster Kampf</translation>
     </message>
     <message>
@@ -484,8 +507,8 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Drücke den gewüschten Knopd auf dem Controller.</translation>
     </message>
     <message>
-        <source>Previous fight</source>
-        <translation>Vorheriger Kampf</translation>
+        <source>Prev contest</source>
+        <translation>Voriger Kampf</translation>
     </message>
     <message>
         <source>Raw code %1</source>
@@ -512,8 +535,12 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Joystick rechts</translation>
     </message>
     <message>
-        <source>SECOND FIGHTER</source>
-        <translation>ZWEITER KÄMPFER</translation>
+        <source>SIDE A</source>
+        <translation>SEITE A</translation>
+    </message>
+    <message>
+        <source>SIDE B</source>
+        <translation>SEITE B</translation>
     </message>
     <message>
         <source>Show pressed buttons</source>
@@ -598,6 +625,18 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Golden-Score einschalten</translation>
     </message>
     <message>
+        <source>Athlete 1 (first last)</source>
+        <translation>Athlet 1 (Vorname Nachname)</translation>
+    </message>
+    <message>
+        <source>Athlete 2 (first last)</source>
+        <translation>Athlet 2 (Vorname Nachname)</translation>
+    </message>
+    <message>
+        <source>Athletes</source>
+        <translation>Kämpfer</translation>
+    </message>
+    <message>
         <source>Auto Award Points</source>
         <translation>Wertungen automatisch setzen</translation>
     </message>
@@ -670,14 +709,6 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>F2</translation>
     </message>
     <message>
-        <source>Fighters</source>
-        <translation>Kämpfer</translation>
-    </message>
-    <message>
-        <source>First Fighter (first last)</source>
-        <translation>Erster Kämpfer (Vorname Nachname)</translation>
-    </message>
-    <message>
         <source>Golden Score</source>
         <translation>Golden-Score</translation>
     </message>
@@ -726,12 +757,12 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Vereine verwalten</translation>
     </message>
     <message>
-        <source>Manage fight categories</source>
-        <translation>Kategorien und Gewichtsklassen verwalten</translation>
+        <source>Manage atheletes</source>
+        <translation>Athleten verwalten</translation>
     </message>
     <message>
-        <source>Manage fighters</source>
-        <translation>Kämpfer verwalten</translation>
+        <source>Manage contest categories</source>
+        <translation>Kategorien verwalten</translation>
     </message>
     <message>
         <source>Open</source>
@@ -784,10 +815,6 @@ Mögliche Spezifikatorens sind: %1</translation>
     <message>
         <source>Save</source>
         <translation>Speichern</translation>
-    </message>
-    <message>
-        <source>Second Fighter (first last)</source>
-        <translation>Zweiter Kämpfer (Vorname Nachname)</translation>
     </message>
     <message>
         <source>Secondary Display</source>
@@ -964,10 +991,6 @@ Mögliche Spezifikatorens sind: %1</translation>
 <context>
     <name>MainWindowTeam</name>
     <message>
-        <source> (saved)</source>
-        <translation> (gespeichert)</translation>
-    </message>
-    <message>
         <source>&amp;Info Header</source>
         <translation>&amp;Info-Titelzeitle</translation>
     </message>
@@ -990,6 +1013,10 @@ Mögliche Spezifikatorens sind: %1</translation>
     <message>
         <source>About Ipponboard</source>
         <translation>Über Ipponboard</translation>
+    </message>
+    <message>
+        <source>Athletes</source>
+        <translation>Kämpfer</translation>
     </message>
     <message>
         <source>Auto Adjust Points</source>
@@ -1016,8 +1043,12 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Vereine</translation>
     </message>
     <message>
-        <source>Continue with next fight (current data will be saved)</source>
-        <translation>Mit dem nächsten Kampf fortfahren (aktueller Punktestand wird gespeichert)</translation>
+        <source>Competition</source>
+        <translation>Turnier</translation>
+    </message>
+    <message>
+        <source>Continue with next contest (current data will be saved)</source>
+        <translation>Mit dem nächsten Kampf fortfahren (aktuelle Daten werden gespeichert)</translation>
     </message>
     <message>
         <source>Controller</source>
@@ -1108,14 +1139,6 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>F2</translation>
     </message>
     <message>
-        <source>Contest</source>
-        <translation>Kampf</translation>
-    </message>
-    <message>
-        <source>Fighters</source>
-        <translation>Kämpfer</translation>
-    </message>
-    <message>
         <source>File Version mismatch</source>
         <translation>Dateiversion ist unterschiedlich</translation>
     </message>
@@ -1160,16 +1183,16 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Ausrichter</translation>
     </message>
     <message>
-        <source>Import Fighters</source>
-        <translation>Kämpfer importieren</translation>
+        <source>Import Athletes</source>
+        <translation>Athleten importieren</translation>
     </message>
     <message>
         <source>Ipponboard</source>
         <translation>Ipponboard</translation>
     </message>
     <message>
-        <source>Ipponboard fight list %1</source>
-        <translation>Ipponboard Kämpferliste %1</translation>
+        <source>Ipponboard draw %1</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>JSON File (*.json)</source>
@@ -1272,8 +1295,8 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Drucken</translation>
     </message>
     <message>
-        <source>Re-load previous fight data (Note: the current data will be saved)</source>
-        <translation>Daten des vorherigen Kampfes laden (Hinweis: die aktuellen Daten werden gespeichert)</translation>
+        <source>Re-load previous contest data (Note: the current data will be saved)</source>
+        <translation>Vorige Wettkampfdaten laden (Hinweis: die aktuellen Daten werden gespeichert)</translation>
     </message>
     <message>
         <source>Really reset complete score table?</source>
@@ -1356,7 +1379,7 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Gewichtsklassen festlegen</translation>
     </message>
     <message>
-        <source>Set round time for all fights</source>
+        <source>Set round time for all contests</source>
         <translation>Rundenzeit für alle Kämpfe setzen</translation>
     </message>
     <message>
@@ -1408,16 +1431,16 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Zur Punktetabelle wechseln</translation>
     </message>
     <message>
-        <source>The match was loaded successfully!</source>
-        <translation>Die Begegnung wurde erfolgreich geladen!</translation>
+        <source>The competition could not be saved to %1</source>
+        <translation>Die Begegnung konnte nicht in %1 gespeichert werden</translation>
+    </message>
+    <message>
+        <source>The team competition was loaded successfully!</source>
+        <translation>Die Mannschaftsbegegnung wurde erfolgreich geladen!</translation>
     </message>
     <message>
         <source>The team competition was saved successfully!</source>
-        <translation>Die Begegnung wurde erfolgreich gespeichert!</translation>
-    </message>
-    <message>
-        <source>The team competition could not be saved to %1</source>
-        <translation>Das Tunier konnte nicht nach %1 gespeichert werden</translation>
+        <translation>Die Mannschaftsbegegnung wurde erfolgreich gespeichert!</translation>
     </message>
     <message>
         <source>Theme</source>
@@ -1458,10 +1481,6 @@ Mögliche Spezifikatorens sind: %1</translation>
     <message>
         <source>Toggles the info header (mat and category/weight class) on and off</source>
         <translation>Schaltet die Informationstitelleiste (Matte, Kategorie/Gewichtsklasse) an und aus</translation>
-    </message>
-    <message>
-        <source>Competition</source>
-        <translation>Turnier</translation>
     </message>
     <message>
         <source>User Manual</source>
@@ -1511,12 +1530,12 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation># Runden</translation>
     </message>
     <message>
-        <source>%1 fights total</source>
-        <translation>%1 Kämpfe gesamt</translation>
+        <source>%1 contests total</source>
+        <translation>%1 Begegnungen gesamt</translation>
     </message>
     <message>
-        <source>%1 fights total, %2 per round</source>
-        <translation>%1 Käpfe gesamt, %2 pro Runde</translation>
+        <source>%1 contests total, %2 per round</source>
+        <translation>%1 Begegnungen gesamt, %2 pro Runde</translation>
     </message>
     <message>
         <source>*new*</source>
@@ -1531,16 +1550,16 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Alle Unterbewertungen zählen</translation>
     </message>
     <message>
-        <source>Enables to specify overrides for the fight time for certain categories. E.g. &quot;U12:120;U15:180;U18:240&quot;</source>
-        <translation>Erlaubt es die Kampfzeit für bestimmte Gewichtsklassen zu überschreiben: z.B. &quot;U12:120;U15:180;U18:240&quot;</translation>
+        <source>Contest Time</source>
+        <translation>Kampfzeit</translation>
+    </message>
+    <message>
+        <source>Enables to specify overrides for the contest time for certain categories. E.g. &quot;U12:120;U15:180;U18:240&quot;</source>
+        <translation>Erlaubt es, die Wettkampfzeit für bestimmte Kategorien zu überschreiben. z.B. &quot;U12:120;U15:180;U18:240&quot;</translation>
     </message>
     <message>
         <source>FIGHTS_PER_ROUND</source>
         <translation>Kämpfe pro Runde</translation>
-    </message>
-    <message>
-        <source>Contest Duration</source>
-        <translation>Kampfzeit</translation>
     </message>
     <message>
         <source>Indicates that all weights will be used two times</source>
@@ -1575,8 +1594,8 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Regeln</translation>
     </message>
     <message>
-        <source>Sub-scores are valued even if the fight is lost</source>
-        <translation>Unterbewertungen werden auch für verlorene Kämpfe mitgezählt</translation>
+        <source>Sub-scores are valued even if the contest is lost</source>
+        <translation>Unterbewertung wird berücksichtigt, auch wenn die Begegnung verloren wurde</translation>
     </message>
     <message>
         <source>Subtitle</source>
@@ -1587,12 +1606,12 @@ Mögliche Spezifikatorens sind: %1</translation>
         <translation>Vorlage</translation>
     </message>
     <message>
-        <source>The fight duration</source>
-        <translation>Die Kampfzeit in Minuten und Sekunden</translation>
+        <source>The contest duration</source>
+        <translation>Die Wettkampfzeit</translation>
     </message>
     <message>
-        <source>The fight duration in seconds</source>
-        <translation>Die Kampfzeit in Sekunden</translation>
+        <source>The contest duration in seconds</source>
+        <translation>Die Wettkampfzeit in Sekunden</translation>
     </message>
     <message>
         <source>The overrides should be something like this:
@@ -1672,6 +1691,10 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>Unterstütze das Projekt:</translation>
     </message>
     <message>
+        <source>The 🥋 Judo scoreboard</source>
+        <translation>Die 🥋 Judo-Wettkampfanzeige</translation>
+    </message>
+    <message>
         <source>Version %1 available (currently using: %2)</source>
         <translation>Version %1 verfügbar (aktuell in Verwendung: %2)</translation>
     </message>
@@ -1682,10 +1705,6 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
     <message>
         <source>en</source>
         <translation>de</translation>
-    </message>
-    <message>
-        <source>the 🥋 Judo scoreboard</source>
-        <translation>die 🥋 Judo-Wettkampfanzeige</translation>
     </message>
 </context>
 <context>
@@ -1703,12 +1722,12 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>Formatspzifikation enthält ungültigen Trenner: %1</translation>
     </message>
     <message>
-        <source>Imported %1 new fighters.</source>
-        <translation>%1 neue Kämpfer importiert.</translation>
+        <source>Imported %1 new athletes.</source>
+        <translation>%1 neue Athleten importiert.</translation>
     </message>
     <message>
-        <source>Successfully exported %1 fighters.</source>
-        <translation>%1 Kämper erfolgreich exportiert.</translation>
+        <source>Successfully exported %1 athletes.</source>
+        <translation>%1 Athleten erfolgreich exportiert.</translation>
     </message>
 </context>
 <context>
@@ -1776,6 +1795,10 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
     <message>
         <source>...gamepad status text...</source>
         <translation>...Gamepad-Statustext...</translation>
+    </message>
+    <message>
+        <source>Athlete import/export format</source>
+        <translation>Import-/Exportformat für Athleten</translation>
     </message>
     <message>
         <source>Backspace</source>
@@ -1846,24 +1869,16 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>F9</translation>
     </message>
     <message>
-        <source>Fighter import/export format</source>
-        <translation>Format für Kämpferim-/-export</translation>
-    </message>
-    <message>
-        <source>First Fighter (left controller side)</source>
-        <translation>Erster Kämpfer (linke Controllerseite)</translation>
-    </message>
-    <message>
-        <source>Fonts &amp;&amp; Colors (Fighters)</source>
-        <translation>Schriften &amp;&amp; Farben (Kämpfer)</translation>
+        <source>Fonts &amp;&amp; Colors (Athletes)</source>
+        <translation>Schrift und Farbe (Athleten)</translation>
     </message>
     <message>
         <source>Fonts &amp;&amp; Colors (Main)</source>
         <translation>Schriften &amp;&amp; Farben (allgemein)</translation>
     </message>
     <message>
-        <source>Format specifier for fighter import and export</source>
-        <translation>Formatspezifikation for den Kämpferim- und -export</translation>
+        <source>Format specifier for athlete import and export</source>
+        <translation>Formatspezifizierer für Athleten-Import/-Export</translation>
     </message>
     <message>
         <source>Gamepad</source>
@@ -1902,14 +1917,6 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>Umkehren</translation>
     </message>
     <message>
-        <source>Joystick Axes (left)</source>
-        <translation>Joystick-Axen (links)</translation>
-    </message>
-    <message>
-        <source>Joystick Axes (right)</source>
-        <translation>Joystick-Axen (rechts)</translation>
-    </message>
-    <message>
         <source>Key</source>
         <translation>Taste</translation>
     </message>
@@ -1920,14 +1927,6 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
     <message>
         <source>Left</source>
         <translation>Links</translation>
-    </message>
-    <message>
-        <source>Left X</source>
-        <translation>Links X</translation>
-    </message>
-    <message>
-        <source>Left Y</source>
-        <translation>Links Y</translation>
     </message>
     <message>
         <source>Mat</source>
@@ -1990,7 +1989,7 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>Nächster</translation>
     </message>
     <message>
-        <source>Next fight</source>
+        <source>Next contest</source>
         <translation>Nächster Kampf</translation>
     </message>
     <message>
@@ -2014,12 +2013,20 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>Abspielen</translation>
     </message>
     <message>
+        <source>Points/Penalties (left joystick axes):</source>
+        <translation>Wertungen/Strafen (linke Joystickachse):</translation>
+    </message>
+    <message>
+        <source>Points/Penalties (right joystick axes):</source>
+        <translation>Wertungen/Strafen (rechte Joystickachse):</translation>
+    </message>
+    <message>
         <source>Prev</source>
         <translation>Vorheriger</translation>
     </message>
     <message>
-        <source>Prev fight</source>
-        <translation>Vorheriger Kampf</translation>
+        <source>Prev contest</source>
+        <translation>Voriger Kampf</translation>
     </message>
     <message>
         <source>Reset Hold Time</source>
@@ -2050,20 +2057,8 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>Rechts</translation>
     </message>
     <message>
-        <source>Right X</source>
-        <translation>Rechts X</translation>
-    </message>
-    <message>
-        <source>Right Y</source>
-        <translation>Rechts Y</translation>
-    </message>
-    <message>
         <source>Screen</source>
         <translation>Bildschirm</translation>
-    </message>
-    <message>
-        <source>Second Fighter (right controller side)</source>
-        <translation>Zweiter Kämpfer (rechte Controllerseite)</translation>
     </message>
     <message>
         <source>Secondary View</source>
@@ -2084,6 +2079,14 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
     <message>
         <source>Show pressed buttons</source>
         <translation>Gedrückte Knöpfe anzeigen</translation>
+    </message>
+    <message>
+        <source>Side A Athlete (left controller side)</source>
+        <translation>Seite A Athlet (linke Seite des Controllers)</translation>
+    </message>
+    <message>
+        <source>Side B Athlete (right controller side)</source>
+        <translation>Seite B Athlet (rechte Seite des Controllers)</translation>
     </message>
     <message>
         <source>Space</source>
@@ -2114,8 +2117,16 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>Breite</translation>
     </message>
     <message>
+        <source>X Axis</source>
+        <translation>X-Achse</translation>
+    </message>
+    <message>
         <source>X offset</source>
         <translation>X-Versatz</translation>
+    </message>
+    <message>
+        <source>Y Axis</source>
+        <translation>Y-Achse</translation>
     </message>
     <message>
         <source>Y offset</source>
@@ -2149,55 +2160,36 @@ Hinweis: Die Zeiten müssen vollständig in Sekunden angegeben werden</translati
         <translation>2</translation>
     </message>
     <message>
+        <source>Athlete vs athlete contests</source>
+        <translation>Einzelwettkampf</translation>
+    </message>
+    <message>
+        <source>Athletes compete as individuals</source>
+        <translation>Athleten treten als Einzelpersonen an</translation>
+    </message>
+    <message>
         <source>I want to show my support as Ipponboard is really helpful.</source>
         <translation>Ich möchte meine Unterstützung zeigen, weil Ipponboard wirklich hilfreich ist.</translation>
     </message>
     <message>
-        <source>Individual Competition</source>
-        <translation>Einzelwettkampf</translation>
+        <source>Individual</source>
+        <translation>Einzel</translation>
     </message>
     <message>
-        <source>Individual contest</source>
-        <translation>Einzelbegegnungen</translation>
+        <source>Team</source>
+        <translation>Mannschaft</translation>
     </message>
     <message>
-        <source>Team Competition</source>
+        <source>Team vs team competition</source>
         <translation>Mannschaftswettkampf</translation>
     </message>
     <message>
-        <source>Team Contests</source>
-        <translation>Teambegegnungen</translation>
+        <source>Teams compete across multiple contests</source>
+        <translation>Mannschaften treten gegeneinander in mehreren Begegnungen an</translation>
     </message>
     <message>
         <source>Welcome to Ipponboard!</source>
         <translation>Willkommen bei Ipponboard!</translation>
-    </message>
-</context>
-<context>
-    <name>CompetitionModel</name>
-    <message>
-        <source>Firstname Lastname</source>
-        <translation>Vorname Nachname</translation>
-    </message>
-    <message>
-        <source>Remaining</source>
-        <translation>Restzeit</translation>
-    </message>
-    <message>
-        <source>Score</source>
-        <translation>UB</translation>
-    </message>
-    <message>
-        <source>Time</source>
-        <translation>Zeit</translation>
-    </message>
-    <message>
-        <source>Weight</source>
-        <translation>Gewicht</translation>
-    </message>
-    <message>
-        <source>Won</source>
-        <translation>Sieg</translation>
     </message>
 </context>
 </TS>

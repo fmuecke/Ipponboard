@@ -1,14 +1,14 @@
-** Ipponboard v2.x **
+** Ipponboard v3.x **
 
-Seit Dezember 2020 ist Ipponboard Open-Source: https://github.com/fmuecke/Ipponboard/blob/main/LICENSE.txt. 
+Ipponboard ist Open-Source: https://github.com/fmuecke/Ipponboard/blob/main/LICENSE.txt. 
 
-Es darf ohne Einschränkung oder Gebühren verwendet oder weitergegeben werden. 
+Es darf ohne Einschrï¿½nkung oder Gebï¿½hren verwendet oder weitergegeben werden. 
 
-Bei der (Weiter-)Entwicklung kannst du unterstützen, indem du
+Bei der (Weiter-)Entwicklung kannst du unterstï¿½tzen, indem du
 
-  - Dein Feedback, deine Wünsche und Anmerkungen mitteilst
+  - Dein Feedback, deine Wï¿½nsche und Anmerkungen mitteilst
   - Dich aktiv an der Entwicklung beteiligst
-  - Oder einen Kaffee oder eine Pizza für den Entwickler spendierst.
+  - Oder einen Kaffee oder eine Pizza fï¿½r den Entwickler spendierst.
 
 Mehr auf der Projektseite: https://github.com/fmuecke/Ipponboard.
 

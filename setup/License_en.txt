@@ -1,6 +1,6 @@
-** Ipponboard v2.x **
+** Ipponboard v3.x **
 
-As of December 2020, Ipponboard is open source: https://github.com/fmuecke/Ipponboard/blob/main/LICENSE.txt.
+Ipponboard is open source: https://github.com/fmuecke/Ipponboard/blob/main/LICENSE.txt.
 
 It may be used and copied without restrictions and free of charge.
 

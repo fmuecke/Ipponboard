@@ -2,10 +2,10 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="nl_NL" sourcelanguage="en_GB">
 <context>
-    <name>AddFighterDlg</name>
+    <name>AddAthleteDlg</name>
     <message>
-        <source>Add Fighter</source>
-        <translation>Deelnemer Toevoegen</translation>
+        <source>Add Athlete</source>
+        <translation>Atleet toevoegen</translation>
     </message>
     <message>
         <source>Club/Team</source>
@@ -18,6 +18,91 @@
     <message>
         <source>Last name</source>
         <translation>Achternaam</translation>
+    </message>
+    <message>
+        <source>Weight</source>
+        <translation>Gewicht</translation>
+    </message>
+</context>
+<context>
+    <name>AthleteManagerDlg</name>
+    <message>
+        <source>&amp;Add</source>
+        <translation>&amp;Toevoegen</translation>
+    </message>
+    <message>
+        <source>&amp;Import</source>
+        <translation>&amp;Importeren</translation>
+    </message>
+    <message>
+        <source>&amp;Remove</source>
+        <translation>&amp;Verwijderen</translation>
+    </message>
+    <message>
+        <source>Add a new athlete</source>
+        <translation>Een nieuwe atleet toevoegen</translation>
+    </message>
+    <message>
+        <source>CSV files (*.csv);;Text files (*.txt)</source>
+        <translation>CSV Bestanden (*.csv);;Tekst Bestanden (*.txt)</translation>
+    </message>
+    <message>
+        <source>Club/Team</source>
+        <translation>Club/team</translation>
+    </message>
+    <message>
+        <source>E&amp;xport</source>
+        <translation>&amp;Exporteer</translation>
+    </message>
+    <message>
+        <source>Export athletes</source>
+        <translation>Atleten exporteren</translation>
+    </message>
+    <message>
+        <source>First Name</source>
+        <translation>Voornaam</translation>
+    </message>
+    <message>
+        <source>Import athletes</source>
+        <translation>Atleten importeren</translation>
+    </message>
+    <message>
+        <source>Invalid format. Please correct your input.</source>
+        <translation>Incorrect formaat. Corrigeer uw ingave aub.</translation>
+    </message>
+    <message>
+        <source>Last Name</source>
+        <translation>Achternaam</translation>
+    </message>
+    <message>
+        <source>Manage Athletes</source>
+        <translation>Atleten beheren</translation>
+    </message>
+    <message>
+        <source>Name CSV file to store athletes in</source>
+        <translation>Geef het CSV-bestand een naam om de atleten in op te slaan</translation>
+    </message>
+    <message>
+        <source>Remove the currently selected weight class</source>
+        <translation>Verwijder de huidige geselecteerde gewichtsklasse</translation>
+    </message>
+    <message>
+        <source>Select CSV file with athletes</source>
+        <translation>Selecteer CSV-bestand met atleten</translation>
+    </message>
+    <message>
+        <source>Settings for import/export</source>
+        <translation>Instellingen voor Importeren/Exporteren</translation>
+    </message>
+    <message>
+        <source>Specify import/export format</source>
+        <translation>Specifieer het Importeer/Exporteer formaat</translation>
+    </message>
+    <message>
+        <source>Use valid specifiers and some kind of separator (;,:|/ etc.)
+Valid specifiers are: %1</source>
+        <translation>Gebruik geldige velden en mogelijke scheidigstekens (;,:|/ enz.)
+Geldige velden zijn: %1</translation>
     </message>
     <message>
         <source>Weight</source>
@@ -84,70 +169,30 @@
     </message>
 </context>
 <context>
-    <name>DonationLabel</name>
+    <name>CompetitionModel</name>
     <message>
-        <source>Best score board ever!</source>
-        <translation>Beste scorebord ooit!</translation>
+        <source>Firstname Lastname</source>
+        <translation>Voornaam Achternaam</translation>
     </message>
     <message>
-        <source>Buy them a coffee</source>
-        <translation></translation>
+        <source>Remaining</source>
+        <translation>Overblijvende</translation>
     </message>
     <message>
-        <source>Contribute</source>
-        <translation>Bijdragen</translation>
+        <source>Score</source>
+        <translation>Score</translation>
     </message>
     <message>
-        <source>Donate a beer (or two)</source>
-        <translation>Doneer een biertje (of twee)</translation>
+        <source>Time</source>
+        <translation>Tijd</translation>
     </message>
     <message>
-        <source>Help keep Ipponboard going</source>
-        <translation></translation>
+        <source>Weight</source>
+        <translation>Gewicht</translation>
     </message>
     <message>
-        <source>I really love Ipponboard!</source>
-        <translation>Ik hou echt van Ipponboard!</translation>
-    </message>
-    <message>
-        <source>I want more features!</source>
-        <translation>Ik heb meer functies nodig!</translation>
-    </message>
-    <message>
-        <source>Ipponboard is awesome!</source>
-        <translation>Ipponboard is geweldig!</translation>
-    </message>
-    <message>
-        <source>Ipponboard really saves my day</source>
-        <translation>Ipponboard redt echt mijn dag</translation>
-    </message>
-    <message>
-        <source>Ipponboard rocks!</source>
-        <translation>Ipponboard rocks!</translation>
-    </message>
-    <message>
-        <source>Please fix this bug...</source>
-        <translation>Los deze fout op ...</translation>
-    </message>
-    <message>
-        <source>Show appreciation and donate a buck</source>
-        <translation>Toon je waardering en doneer een dollar</translation>
-    </message>
-    <message>
-        <source>Support future development</source>
-        <translation>Ondersteuning van toekomstige ontwikkeling</translation>
-    </message>
-    <message>
-        <source>Thanks for the great work</source>
-        <translation>Bedankt voor het geweldige werk</translation>
-    </message>
-    <message>
-        <source>Thanks for your work</source>
-        <translation>Bedankt voor je inzet</translation>
-    </message>
-    <message>
-        <source>Treat them to a pizza</source>
-        <translation>Trakteer ze op een pizza</translation>
+        <source>Won</source>
+        <translation>Won</translation>
     </message>
 </context>
 <context>
@@ -238,99 +283,81 @@
     </message>
 </context>
 <context>
-    <name>AthleteManagerDlg</name>
+    <name>DonationLabel</name>
     <message>
-        <source>&amp;Add</source>
-        <translation>&amp;Toevoegen</translation>
+        <source>Best score board ever!</source>
+        <translation>Beste scorebord ooit!</translation>
     </message>
     <message>
-        <source>&amp;Import</source>
-        <translation>&amp;Importeren</translation>
+        <source>Buy them a coffee</source>
+        <translation></translation>
     </message>
     <message>
-        <source>&amp;Remove</source>
-        <translation>&amp;Verwijderen</translation>
+        <source>Contribute</source>
+        <translation>Bijdragen</translation>
     </message>
     <message>
-        <source>Add a new fighter</source>
-        <translation>Een nieuwe deelnemer toevoegen</translation>
+        <source>Donate a beer (or two)</source>
+        <translation>Doneer een biertje (of twee)</translation>
     </message>
     <message>
-        <source>CSV files (*.csv);;Text files (*.txt)</source>
-        <translation>CSV Bestanden (*.csv);;Tekst Bestanden (*.txt)</translation>
+        <source>Help keep Ipponboard going</source>
+        <translation></translation>
     </message>
     <message>
-        <source>Club/Team</source>
-        <translation>Club/team</translation>
+        <source>I really love Ipponboard!</source>
+        <translation>Ik hou echt van Ipponboard!</translation>
     </message>
     <message>
-        <source>E&amp;xport</source>
-        <translation>&amp;Exporteer</translation>
+        <source>I want more features!</source>
+        <translation>Ik heb meer functies nodig!</translation>
     </message>
     <message>
-        <source>Export fighters</source>
-        <translation>Exporteer Deelnemers</translation>
+        <source>Ipponboard is awesome!</source>
+        <translation>Ipponboard is geweldig!</translation>
     </message>
     <message>
-        <source>First Name</source>
-        <translation>Voornaam</translation>
+        <source>Ipponboard really saves my day</source>
+        <translation>Ipponboard redt echt mijn dag</translation>
     </message>
     <message>
-        <source>Import fighters</source>
-        <translation>Importeer Deelnemers</translation>
+        <source>Ipponboard rocks!</source>
+        <translation>Ipponboard rocks!</translation>
     </message>
     <message>
-        <source>Invalid format. Please correct your input.</source>
-        <translation>Incorrect formaat. Corrigeer uw ingave aub.</translation>
+        <source>Please fix this bug...</source>
+        <translation>Los deze fout op ...</translation>
     </message>
     <message>
-        <source>Last Name</source>
-        <translation>Achternaam</translation>
+        <source>Show appreciation and donate a buck</source>
+        <translation>Toon je waardering en doneer een dollar</translation>
     </message>
     <message>
-        <source>Manage Fighters</source>
-        <translation>Bewerk deelnemers</translation>
+        <source>Support future development</source>
+        <translation>Ondersteuning van toekomstige ontwikkeling</translation>
     </message>
     <message>
-        <source>Name CSV file to store fighters in</source>
-        <translation>Naam CSV bestand om Deelnemers in op te slaan</translation>
+        <source>Thanks for the great work</source>
+        <translation>Bedankt voor het geweldige werk</translation>
     </message>
     <message>
-        <source>Remove the currently selected weight class</source>
-        <translation>Verwijder de huidige geselecteerde gewichtsklasse</translation>
+        <source>Thanks for your work</source>
+        <translation>Bedankt voor je inzet</translation>
     </message>
     <message>
-        <source>Select CSV file with fighters</source>
-        <translation>Selecteer CSV-bestand met de Deelnemers</translation>
-    </message>
-    <message>
-        <source>Settings for import/export</source>
-        <translation>Instellingen voor Importeren/Exporteren</translation>
-    </message>
-    <message>
-        <source>Specify import/export format</source>
-        <translation>Specifieer het Importeer/Exporteer formaat</translation>
-    </message>
-    <message>
-        <source>Use valid specifiers and some kind of separator (;,:|/ etc.)
-Valid specifiers are: %1</source>
-        <translation>Gebruik geldige velden en mogelijke scheidigstekens (;,:|/ enz.)
-Geldige velden zijn: %1</translation>
-    </message>
-    <message>
-        <source>Weight</source>
-        <translation>Gewicht</translation>
+        <source>Treat them to a pizza</source>
+        <translation>Trakteer ze op een pizza</translation>
     </message>
 </context>
 <context>
     <name>Ipponboard::Controller</name>
     <message>
-        <source>First</source>
-        <translation>Eerste</translation>
+        <source>Side A</source>
+        <translation>Zijde A</translation>
     </message>
     <message>
-        <source>Second</source>
-        <translation>Tweede</translation>
+        <source>Side B</source>
+        <translation>Zijde B</translation>
     </message>
 </context>
 <context>
@@ -380,10 +407,6 @@ Geldige velden zijn: %1</translation>
         <translation>De diagnose is gestopt.</translation>
     </message>
     <message>
-        <source>FIRST FIGHTER</source>
-        <translation>Eerste Deelnemer</translation>
-    </message>
-    <message>
         <source>Gamepad not ready for diagnostics.</source>
         <translation>De gamepad is niet gereed voor diagnose.</translation>
     </message>
@@ -416,8 +439,8 @@ Geldige velden zijn: %1</translation>
         <translation>Neutraal</translation>
     </message>
     <message>
-        <source>Next fight</source>
-        <translation>Volgende Wedstrijd</translation>
+        <source>Next contest</source>
+        <translation>Volgende wedstrijd</translation>
     </message>
     <message>
         <source>No gamepad detected for capture.</source>
@@ -484,7 +507,7 @@ Geldige velden zijn: %1</translation>
         <translation>Druk op de gewenste knop op de afstandsbediening.</translation>
     </message>
     <message>
-        <source>Previous fight</source>
+        <source>Prev contest</source>
         <translation>Vorige wedstrijd</translation>
     </message>
     <message>
@@ -512,8 +535,12 @@ Geldige velden zijn: %1</translation>
         <translation>Rechter joystick</translation>
     </message>
     <message>
-        <source>SECOND FIGHTER</source>
-        <translation>Tweede Deelnemer</translation>
+        <source>SIDE A</source>
+        <translation>ZIJDE A</translation>
+    </message>
+    <message>
+        <source>SIDE B</source>
+        <translation>ZIJDE B</translation>
     </message>
     <message>
         <source>Show pressed buttons</source>
@@ -598,6 +625,18 @@ Geldige velden zijn: %1</translation>
         <translation>Activeer Golden Score Tijd</translation>
     </message>
     <message>
+        <source>Athlete 1 (first last)</source>
+        <translation>Atleet 1 (Voornaam Achternaam)</translation>
+    </message>
+    <message>
+        <source>Athlete 2 (first last)</source>
+        <translation>Atleet 2 (Voornaam Achternaam)</translation>
+    </message>
+    <message>
+        <source>Athletes</source>
+        <translation>Atleten</translation>
+    </message>
+    <message>
         <source>Auto Award Points</source>
         <translation>Auto aanpassen punten</translation>
     </message>
@@ -670,14 +709,6 @@ Geldige velden zijn: %1</translation>
         <translation>F2</translation>
     </message>
     <message>
-        <source>Fighters</source>
-        <translation>Deelnemers</translation>
-    </message>
-    <message>
-        <source>First Fighter (first last)</source>
-        <translation>Eerste Deelnemer (Voornaam Achternaam)</translation>
-    </message>
-    <message>
         <source>Golden Score</source>
         <translation>Golden Score</translation>
     </message>
@@ -726,12 +757,12 @@ Geldige velden zijn: %1</translation>
         <translation>Bewerk Clubs</translation>
     </message>
     <message>
-        <source>Manage fight categories</source>
-        <translation>Bewerk Wedstrijdcategorieën</translation>
+        <source>Manage atheletes</source>
+        <translation>Atleten beheren</translation>
     </message>
     <message>
-        <source>Manage fighters</source>
-        <translation>Bewerk Deelnemers</translation>
+        <source>Manage contest categories</source>
+        <translation>Beheer wedstrijdcategorieën</translation>
     </message>
     <message>
         <source>Open</source>
@@ -784,10 +815,6 @@ Geldige velden zijn: %1</translation>
     <message>
         <source>Save</source>
         <translation>Opslaan</translation>
-    </message>
-    <message>
-        <source>Second Fighter (first last)</source>
-        <translation>Tweede Deelnemer (Voornaam Achternaam)</translation>
     </message>
     <message>
         <source>Secondary Display</source>
@@ -964,10 +991,6 @@ Geldige velden zijn: %1</translation>
 <context>
     <name>MainWindowTeam</name>
     <message>
-        <source> (saved)</source>
-        <translation> (opslaaned)</translation>
-    </message>
-    <message>
         <source>&amp;Info Header</source>
         <translation>&amp;Informatiebanner</translation>
     </message>
@@ -990,6 +1013,10 @@ Geldige velden zijn: %1</translation>
     <message>
         <source>About Ipponboard</source>
         <translation>Over Ipponboard</translation>
+    </message>
+    <message>
+        <source>Athletes</source>
+        <translation>Atleten</translation>
     </message>
     <message>
         <source>Auto Adjust Points</source>
@@ -1016,9 +1043,12 @@ Geldige velden zijn: %1</translation>
         <translation>Clubs</translation>
     </message>
     <message>
-        <source>Continue with next fight (current data will be saved)</source>
-        <translatorcomment>strijd?</translatorcomment>
-        <translation>Doorgaan met volgende strijd (huidige gegevens worden opgeslagen)</translation>
+        <source>Competition</source>
+        <translation>Toernooi</translation>
+    </message>
+    <message>
+        <source>Continue with next contest (current data will be saved)</source>
+        <translation>Ga verder met de volgende wedstrijd (de huidige gegevens worden opgeslagen)</translation>
     </message>
     <message>
         <source>Controller</source>
@@ -1109,14 +1139,6 @@ Geldige velden zijn: %1</translation>
         <translation>F2</translation>
     </message>
     <message>
-        <source>Contest</source>
-        <translation>Ontmoeting</translation>
-    </message>
-    <message>
-        <source>Fighters</source>
-        <translation>Deelnemers</translation>
-    </message>
-    <message>
         <source>File Version mismatch</source>
         <translation>Bestandsversie komt niet overeen</translation>
     </message>
@@ -1161,16 +1183,16 @@ Geldige velden zijn: %1</translation>
         <translation>Gastheer</translation>
     </message>
     <message>
-        <source>Import Fighters</source>
-        <translation>Importeer Deelnemers</translation>
+        <source>Import Athletes</source>
+        <translation>Atleten importeren</translation>
     </message>
     <message>
         <source>Ipponboard</source>
         <translation>Ipponboard</translation>
     </message>
     <message>
-        <source>Ipponboard fight list %1</source>
-        <translation>Ipponboard-gevechtslijst %1</translation>
+        <source>Ipponboard draw %1</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>JSON File (*.json)</source>
@@ -1273,8 +1295,8 @@ Geldige velden zijn: %1</translation>
         <translation>Printen</translation>
     </message>
     <message>
-        <source>Re-load previous fight data (Note: the current data will be saved)</source>
-        <translation>Eerdere vechtgegevens opnieuw laden (Opmerking: de huidige gegevens worden opgeslagen)</translation>
+        <source>Re-load previous contest data (Note: the current data will be saved)</source>
+        <translation>Vorige wedstrijdgegevens opnieuw laden (Let op: de huidige gegevens worden opgeslagen)</translation>
     </message>
     <message>
         <source>Really reset complete score table?</source>
@@ -1357,8 +1379,8 @@ Geldige velden zijn: %1</translation>
         <translation>Gewichten instellen</translation>
     </message>
     <message>
-        <source>Set round time for all fights</source>
-        <translation>Set ronde tijd voor alle gevechten</translation>
+        <source>Set round time for all contests</source>
+        <translation>Stel de rondetijd in voor alle wedstrijden.</translation>
     </message>
     <message>
         <source>Set the hold timer to a certain value</source>
@@ -1409,16 +1431,16 @@ Geldige velden zijn: %1</translation>
         <translation>Schakelen naar scoretabel</translation>
     </message>
     <message>
-        <source>The match was loaded successfully!</source>
-        <translation>De wedstrijd is succesvol geladen!</translation>
-    </message>
-    <message>
-        <source>The match was saved successfully!</source>
-        <translation>De wedstrijd is succesvol opgeslagen!</translation>
-    </message>
-    <message>
         <source>The competition could not be saved to %1</source>
         <translation>Het toernooi kon niet worden opgeslagen in %1</translation>
+    </message>
+    <message>
+        <source>The team competition was loaded successfully!</source>
+        <translation>De teamcompetitie is geladen!</translation>
+    </message>
+    <message>
+        <source>The team competition was saved successfully!</source>
+        <translation>De teamcompetitie is opgeslagen!</translation>
     </message>
     <message>
         <source>Theme</source>
@@ -1460,10 +1482,6 @@ Geldige velden zijn: %1</translation>
     <message>
         <source>Toggles the info header (mat and category/weight class) on and off</source>
         <translation>Schakel de Informatiebanner (Mat en categorie/gewichtsklasse) aan/uit</translation>
-    </message>
-    <message>
-        <source>Competition</source>
-        <translation>Toernooi</translation>
     </message>
     <message>
         <source>User Manual</source>
@@ -1513,12 +1531,12 @@ Geldige velden zijn: %1</translation>
         <translation># Ronde</translation>
     </message>
     <message>
-        <source>%1 fights total</source>
-        <translation>%1 gevechten in totaal</translation>
+        <source>%1 contests total</source>
+        <translation>%1 wedstrijden totaal</translation>
     </message>
     <message>
-        <source>%1 fights total, %2 per round</source>
-        <translation>%1 gevechten in totaal, %2 per ronde</translation>
+        <source>%1 contests total, %2 per round</source>
+        <translation>%1 van de wedstrijden in totaal, %2 per ronde</translation>
     </message>
     <message>
         <source>*new*</source>
@@ -1533,16 +1551,16 @@ Geldige velden zijn: %1</translation>
         <translation>Alle subscores tellen</translation>
     </message>
     <message>
-        <source>Enables to specify overrides for the fight time for certain categories. E.g. &quot;U12:120;U15:180;U18:240&quot;</source>
-        <translation>Hiermee kunt u overschrijvingen opgeven voor de vechttijd voor bepaalde categorieën. Bijv. &quot;U12: 120; U15: 180; U18: 240&quot;</translation>
+        <source>Contest Time</source>
+        <translation>Wedstrijdtijd</translation>
+    </message>
+    <message>
+        <source>Enables to specify overrides for the contest time for certain categories. E.g. &quot;U12:120;U15:180;U18:240&quot;</source>
+        <translation>Hiermee kunnen afwijkende wedstrijdduur aanvangstijden voor bepaalde categorieën worden ingesteld. Bijvoorbeeld: &quot;U12:120;U15:180;U18:240&quot;</translation>
     </message>
     <message>
         <source>FIGHTS_PER_ROUND</source>
         <translation>GEVECHTEN_PER_RONDE</translation>
-    </message>
-    <message>
-        <source>Contest Duration</source>
-        <translation>Vechttijd</translation>
     </message>
     <message>
         <source>Indicates that all weights will be used two times</source>
@@ -1577,8 +1595,8 @@ Geldige velden zijn: %1</translation>
         <translation>Regels</translation>
     </message>
     <message>
-        <source>Sub-scores are valued even if the fight is lost</source>
-        <translation>Subscores worden zelfs gewaardeerd als het gevecht verloren is</translation>
+        <source>Sub-scores are valued even if the contest is lost</source>
+        <translation>De tussenresultaten tellen mee, zelfs als de wedstrijd verloren is.</translation>
     </message>
     <message>
         <source>Subtitle</source>
@@ -1589,12 +1607,12 @@ Geldige velden zijn: %1</translation>
         <translation>Voorlegging</translation>
     </message>
     <message>
-        <source>The fight duration</source>
-        <translation>De vechtduur</translation>
+        <source>The contest duration</source>
+        <translation>De duur van de wedstrijd</translation>
     </message>
     <message>
-        <source>The fight duration in seconds</source>
-        <translation>De vechtduur in seconden</translation>
+        <source>The contest duration in seconds</source>
+        <translation>De duur van de wedstrijd in seconden</translation>
     </message>
     <message>
         <source>The overrides should be something like this:
@@ -1674,6 +1692,10 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>Steun het project:</translation>
     </message>
     <message>
+        <source>The 🥋 Judo scoreboard</source>
+        <translation>Het 🥋 Judo-scorebord</translation>
+    </message>
+    <message>
         <source>Version %1 available (currently using: %2)</source>
         <translation>Versie %1 beschikbaar (momenteel gebruikt: %2)</translation>
     </message>
@@ -1684,10 +1706,6 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
     <message>
         <source>en</source>
         <translation>en</translation>
-    </message>
-    <message>
-        <source>the 🥋 Judo scoreboard</source>
-        <translation>het 🥋 judowedstrijdprogramma</translation>
     </message>
 </context>
 <context>
@@ -1705,12 +1723,12 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>Het formaat heeft een verkeerd scheidingsteken:%1</translation>
     </message>
     <message>
-        <source>Imported %1 new fighters.</source>
-        <translation>%1 nieuwe deelnemers geimporeerd.</translation>
+        <source>Imported %1 new athletes.</source>
+        <translation>%1 nieuwe atleten geïmporteerd.</translation>
     </message>
     <message>
-        <source>Successfully exported %1 fighters.</source>
-        <translation>Succesvol %1 deelnemers geëxporteerd.</translation>
+        <source>Successfully exported %1 athletes.</source>
+        <translation>Succesvol %1 van de atleten geëxporteerd.</translation>
     </message>
 </context>
 <context>
@@ -1778,6 +1796,10 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
     <message>
         <source>...gamepad status text...</source>
         <translation>...status van de gamepad...</translation>
+    </message>
+    <message>
+        <source>Athlete import/export format</source>
+        <translation>Import-/exportformaat voor atleten</translation>
     </message>
     <message>
         <source>Backspace</source>
@@ -1848,24 +1870,16 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>F9</translation>
     </message>
     <message>
-        <source>Fighter import/export format</source>
-        <translation>Formaat Importeren/Exporteren Deelnemers</translation>
-    </message>
-    <message>
-        <source>First Fighter (left controller side)</source>
-        <translation>Eerste vechter (linkerkant van de controller)</translation>
-    </message>
-    <message>
-        <source>Fonts &amp;&amp; Colors (Fighters)</source>
-        <translation></translation>
+        <source>Fonts &amp;&amp; Colors (Athletes)</source>
+        <translation>Lettertypen en kleuren (atleten)</translation>
     </message>
     <message>
         <source>Fonts &amp;&amp; Colors (Main)</source>
         <translation>Lettertypen &amp;&amp; Kleuren (Hoofdpagina)</translation>
     </message>
     <message>
-        <source>Format specifier for fighter import and export</source>
-        <translation>Specifieer formaat voor importeren en exporteren van deelnemers</translation>
+        <source>Format specifier for athlete import and export</source>
+        <translation>Formaatspecificatie voor het importeren en exporteren van atleten</translation>
     </message>
     <message>
         <source>Gamepad</source>
@@ -1904,14 +1918,6 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>Omkeren</translation>
     </message>
     <message>
-        <source>Joystick Axes (left)</source>
-        <translation>Joystickassen (links)</translation>
-    </message>
-    <message>
-        <source>Joystick Axes (right)</source>
-        <translation>Joystickassen (rechts)</translation>
-    </message>
-    <message>
         <source>Key</source>
         <translation>Toets</translation>
     </message>
@@ -1922,14 +1928,6 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
     <message>
         <source>Left</source>
         <translation>Links</translation>
-    </message>
-    <message>
-        <source>Left X</source>
-        <translation>Links X</translation>
-    </message>
-    <message>
-        <source>Left Y</source>
-        <translation>Links Y</translation>
     </message>
     <message>
         <source>Mat</source>
@@ -1992,8 +1990,8 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>Volgende</translation>
     </message>
     <message>
-        <source>Next fight</source>
-        <translation>Volgende Wedstrijd</translation>
+        <source>Next contest</source>
+        <translation>Volgende wedstrijd</translation>
     </message>
     <message>
         <source>Osaekomi/Toketa</source>
@@ -2016,12 +2014,20 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>Start</translation>
     </message>
     <message>
+        <source>Points/Penalties (left joystick axes):</source>
+        <translation>Punten/Straffen (linker joystickassen):</translation>
+    </message>
+    <message>
+        <source>Points/Penalties (right joystick axes):</source>
+        <translation>Punten/Straffen (rechter joystickassen):</translation>
+    </message>
+    <message>
         <source>Prev</source>
         <translation>Vorige</translation>
     </message>
     <message>
-        <source>Prev fight</source>
-        <translation>Volgende Wedstrijd</translation>
+        <source>Prev contest</source>
+        <translation>Vorige wedstrijd</translation>
     </message>
     <message>
         <source>Reset Hold Time</source>
@@ -2052,20 +2058,8 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>Rechts</translation>
     </message>
     <message>
-        <source>Right X</source>
-        <translation>Rechts X</translation>
-    </message>
-    <message>
-        <source>Right Y</source>
-        <translation>Rechts Y</translation>
-    </message>
-    <message>
         <source>Screen</source>
         <translation>Scherm</translation>
-    </message>
-    <message>
-        <source>Second Fighter (right controller side)</source>
-        <translation>Tweede vechter (rechterkant van de controller)</translation>
     </message>
     <message>
         <source>Secondary View</source>
@@ -2086,6 +2080,14 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
     <message>
         <source>Show pressed buttons</source>
         <translation>Gedruktte knoppen weergeven</translation>
+    </message>
+    <message>
+        <source>Side A Athlete (left controller side)</source>
+        <translation>Zijde A Atleet (linkerzijde van de controller)</translation>
+    </message>
+    <message>
+        <source>Side B Athlete (right controller side)</source>
+        <translation>Zijde B Atleet (rechter controllerzijde)</translation>
     </message>
     <message>
         <source>Space</source>
@@ -2116,8 +2118,16 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>breedte</translation>
     </message>
     <message>
+        <source>X Axis</source>
+        <translation>X-as</translation>
+    </message>
+    <message>
         <source>X offset</source>
         <translation>X-verschuiving</translation>
+    </message>
+    <message>
+        <source>Y Axis</source>
+        <translation>Y-as</translation>
     </message>
     <message>
         <source>Y offset</source>
@@ -2151,55 +2161,36 @@ Opmerking: de tijd moet in seconden alleen worden opgegeven</translation>
         <translation>2</translation>
     </message>
     <message>
+        <source>Athlete vs athlete contests</source>
+        <translation>Wedstrijden tussen atleten</translation>
+    </message>
+    <message>
+        <source>Athletes compete as individuals</source>
+        <translation>Atleten nemen als individuen deel aan wedstrijden</translation>
+    </message>
+    <message>
         <source>I want to show my support as Ipponboard is really helpful.</source>
         <translation>Ik wil mijn steun te betuigen als Ipponboard is echt nuttig.</translation>
     </message>
     <message>
-        <source>Individual Competition</source>
-        <translation>Individueel toernooi</translation>
+        <source>Individual</source>
+        <translation>Individueel</translation>
     </message>
     <message>
-        <source>Single matches</source>
-        <translation>Enkelwedstrijden</translation>
+        <source>Team</source>
+        <translation>Team</translation>
     </message>
     <message>
-        <source>Team Competition</source>
-        <translation>Teamwedstrijd</translation>
+        <source>Team vs team competition</source>
+        <translation>Team tegen team competitie</translation>
     </message>
     <message>
-        <source>Team matches</source>
-        <translation>Teamwedstrijden</translation>
+        <source>Teams compete across multiple contests</source>
+        <translation>Teams nemen deel aan meerdere wedstrijden</translation>
     </message>
     <message>
         <source>Welcome to Ipponboard!</source>
         <translation>Welkom bij Ipponboard!</translation>
-    </message>
-</context>
-<context>
-    <name>CompetitionModel</name>
-    <message>
-        <source>Firstname Lastname</source>
-        <translation>Voornaam Achternaam</translation>
-    </message>
-    <message>
-        <source>Remaining</source>
-        <translation>Overblijvende</translation>
-    </message>
-    <message>
-        <source>Score</source>
-        <translation>Score</translation>
-    </message>
-    <message>
-        <source>Time</source>
-        <translation>Tijd</translation>
-    </message>
-    <message>
-        <source>Weight</source>
-        <translation>Gewicht</translation>
-    </message>
-    <message>
-        <source>Won</source>
-        <translation>Won</translation>
     </message>
 </context>
 </TS>
