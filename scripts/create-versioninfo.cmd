@@ -15,10 +15,10 @@ if "%BASE_DIR%" == "" (
 echo Using: BASE_DIR=%BASE_DIR%
 
 :: --> CHANGE VERSION HERE:
-SET VER1=2
-SET VER2=4
-SET VER3=2
-SET "TAG="
+SET VER1=3
+SET VER2=0
+SET VER3=0
+SET "DISPLAY_VERSION=3.0-preview"
 :: that's it. <--
 
 git log -1 --format=%%h > %BASE_DIR%\.revision
@@ -64,11 +64,7 @@ echo 	const char* const Date = "%REV_DATE%";>>%FILENAME_NO_EXT%.tmp
 echo 	const char* const CopyrightYear = "%DATE:~-4%";>>%FILENAME_NO_EXT%.tmp
 echo 	const char* const VersionStrShort = "%VER1%.%VER2%.%Ver3%";>>%FILENAME_NO_EXT%.tmp
 echo 	const char* const VersionStrFull = "%VER1%.%VER2%.%VER3%.%VER4%";>>%FILENAME_NO_EXT%.tmp
-if "%TAG%"=="" (
-	echo 	const char* const VersionStr = "%VER1%.%VER2%.%VER3%";>>%FILENAME_NO_EXT%.tmp
-) else (
-	echo 	const char* const VersionStr = "%VER1%.%VER2%.%VER3%-%TAG%";>>%FILENAME_NO_EXT%.tmp
-)
+echo 	const char* const VersionStr = "%DISPLAY_VERSION%";>>%FILENAME_NO_EXT%.tmp
 echo }>>%FILENAME_NO_EXT%.tmp
 echo #endif  // BASE__VERSIONINFO_H_>>%FILENAME_NO_EXT%.tmp
 
@@ -113,11 +109,7 @@ ECHO             VALUE "InternalName", "Ipponboard.exe">>%RC_FILE%
 ECHO             VALUE "LegalCopyright", "Copyright (C) 2010-%DATE:~-4% Florian Mücke">>%RC_FILE%
 ECHO             VALUE "OriginalFilename", "Ipponboard.exe">>%RC_FILE%
 ECHO             VALUE "ProductName", "Ipponboard">>%RC_FILE%
-if "%TAG%"=="" (
-ECHO             VALUE "ProductVersion", "%VER1%.%VER2%.%VER3%">>%RC_FILE%
-) else (
-ECHO             VALUE "ProductVersion", "%VER1%.%VER2%.%VER3%-%TAG%">>%RC_FILE%
-)
+ECHO             VALUE "ProductVersion", "%DISPLAY_VERSION%">>%RC_FILE%
 ECHO         END>>%RC_FILE%
 ECHO     END>>%RC_FILE%
 ECHO     BLOCK "VarFileInfo">>%RC_FILE%

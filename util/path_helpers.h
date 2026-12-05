@@ -5,131 +5,140 @@
 #ifndef UTIL__PATH_HELPERS_H_
 #define UTIL__PATH_HELPERS_H_
 
-#ifdef _WIN32
-#	include <Windows.h>
-#	include <Shlobj.h>
-//#	pragma comment(lib,"Shell32.lib")
-#endif
-
 #include <QCoreApplication>
-#include <QFile>
 #include <QDir>
+#include <QFile>
+#include <QFileInfo>
 #include <QStandardPaths>
-#include <QDebug>
-#include <string>
+#include <utility>
 
 namespace fm
 {
 
-namespace
+inline QString ensureDirectory(QString directory)
 {
-
-#ifdef _WIN32
-
-struct KnownFolders
-{
-	// reference: https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid
-
-	static QString get_AppDataDesktop() { return get_folder(FOLDERID_AppDataDesktop); }
-	static QString get_AppDataDocuments() { return get_folder(FOLDERID_AppDataDocuments); }
-	static QString get_AppDataProgramData() { return get_folder(FOLDERID_AppDataProgramData); }
-	static QString get_ApplicationShortcuts() { return get_folder(FOLDERID_ApplicationShortcuts); }
-	static QString get_Desktop() { return get_folder(FOLDERID_Desktop); }
-	static QString get_Documents() { return get_folder(FOLDERID_Documents); }
-	static QString get_DocumentsLibrary() { return get_folder(FOLDERID_DocumentsLibrary); }
-	static QString get_Downloads() { return get_folder(FOLDERID_Downloads); }
-	static QString get_LocalAppData() { return get_folder(FOLDERID_LocalAppData); }
-	static QString get_LocalAppDataLow() { return get_folder(FOLDERID_LocalAppDataLow); }
-	static QString get_Profile() { return get_folder(FOLDERID_Profile); }
-	static QString get_ProgramData() { return get_folder(FOLDERID_ProgramData); }
-	static QString get_ProgramFiles() { return get_folder(FOLDERID_ProgramFiles); }
-#ifdef _WIN64
-static QString get_ProgramFilesX64() { return get_folder(FOLDERID_ProgramFilesX64); }
-#endif
-	static QString get_ProgramFilesX86() { return get_folder(FOLDERID_ProgramFilesX86); }
-	static QString get_RoamingAppData() { return get_folder(FOLDERID_RoamingAppData); }
-	static QString get_ProgramFilesCommon() { return get_folder(FOLDERID_ProgramFilesCommon); }
-
-private:
-	static QString get_folder(GUID folderId)
-	{
-		PWSTR folder{ nullptr };
-		QString result;
-		if (SUCCEEDED(::SHGetKnownFolderPath(folderId, 0, nullptr, &folder)))
-		{
-			result = QDir::toNativeSeparators(QString::fromWCharArray(folder));
-		}
-		::CoTaskMemFree(folder);
-		return result;
-	}
-};
-#endif
-
-QString GetAppDir()
-{
-	return QCoreApplication::applicationDirPath();
+    if (!directory.isEmpty())
+    {
+        QDir().mkpath(directory);
+    }
+    return directory;
 }
 
-QString GetAppConfigDir()
+inline QString GetProgramDataDirForExecutableDir(QString executableDir,
+                                                 bool preferBundleResources = false)
 {
-	auto configDir = QStandardPaths::writableLocation(QStandardPaths::AppConfigLocation);
-	QDir().mkpath(configDir); // make sure directory exists
-	return configDir;
+    const auto cleanedExecutableDir = QDir::cleanPath(std::move(executableDir));
+
+    if (preferBundleResources)
+    {
+        const auto resourcesDir =
+            QDir(cleanedExecutableDir).absoluteFilePath(QStringLiteral("../Resources"));
+        const QFileInfo resourcesInfo(resourcesDir);
+
+        if (resourcesInfo.exists() && resourcesInfo.isDir())
+        {
+            return QDir::cleanPath(resourcesInfo.absoluteFilePath());
+        }
+    }
+
+    return cleanedExecutableDir;
 }
 
-QString GetAppDataDir()
+inline QString GetProgramDataDir()
 {
-	auto dataDir = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
-	QDir().mkpath(dataDir); // make sure directory exists
-	return dataDir;
-}
-
-QString GetAppConfigFilePath(QString fileName)
-{
-	auto configPath = GetAppConfigDir();
-	return QDir::toNativeSeparators(QDir(configPath).filePath(fileName));
-}
-
-QString GetAppDataFilePath(QString fileName)
-{
-	auto configPath = GetAppDataDir();
-	return QDir::toNativeSeparators(QDir(configPath).filePath(fileName));
-}
-
-//TODO: deprecate this and use GetAppConfigFilePath instead!
-const QString GetSettingsFilePath(QString fileName)
-{
-#define EXPERIMENTAL 1
-
-#ifdef EXPERIMENTAL 
-	// use current application directory
-	QString configPath = QCoreApplication::applicationDirPath();
-	return QDir::toNativeSeparators(QDir(configPath).filePath(fileName));
+#if defined(Q_OS_MACOS)
+    constexpr bool kPreferBundleResources = true;
 #else
-#ifdef _WIN32
-	// (1) use file in common app data
-	// (2) create file or error
-
-	QString basePath = KnownFolders::get_LocalAppData();
-	QDir baseDir(basePath);
-	if (!baseDir.exists())
-	{
-		qInfo() << "Using settings file path: " << basePath;
-		return fileName;
-	}
-
-	QString configPath = baseDir.filePath("Ipponboard");
-	if (!QDir(configPath).exists() && !baseDir.mkpath(configPath))
-	{
-		return fileName;
-	}
-
-	return QDir::toNativeSeparators(QDir(configPath).filePath(fileName));	
+    constexpr bool kPreferBundleResources = false;
 #endif
-#endif
+
+    return GetProgramDataDirForExecutableDir(QCoreApplication::applicationDirPath(),
+                                             kPreferBundleResources);
 }
 
-} // anonymous namespace
-} // namespace fmu
+inline QString GetProgramDataFilePath(QString fileName)
+{
+    const auto programDataDir = GetProgramDataDir();
+    return QDir::toNativeSeparators(QDir(programDataDir).filePath(std::move(fileName)));
+}
 
-#endif  // UTIL__PATH_HELPERS_H_
+inline QString GetConfigDir()
+{
+    return ensureDirectory(QStandardPaths::writableLocation(QStandardPaths::AppConfigLocation));
+}
+
+inline QString GetLocalDataDir()
+{
+    return ensureDirectory(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
+}
+
+inline QString GetConfigFilePath(QString fileName)
+{
+    const auto configPath = GetConfigDir();
+    return QDir::toNativeSeparators(QDir(configPath).filePath(std::move(fileName)));
+}
+
+inline QString GetLocalDataFilePath(QString fileName)
+{
+    const auto localDataPath = GetLocalDataDir();
+    return QDir::toNativeSeparators(QDir(localDataPath).filePath(std::move(fileName)));
+}
+
+inline QString ResolveConfigFileForRead(QString fileName)
+{
+    const auto userConfigFile = GetConfigFilePath(fileName);
+    if (QFile::exists(userConfigFile))
+    {
+        return userConfigFile;
+    }
+
+    return GetProgramDataFilePath(std::move(fileName));
+}
+
+inline QString ResolveAssetReference(QString reference, QString ownerDir)
+{
+    if (reference.isEmpty())
+    {
+        return reference;
+    }
+
+    if (reference.startsWith(QStringLiteral(":/")) || QFileInfo(reference).isAbsolute())
+    {
+        return reference;
+    }
+
+    reference.replace(QChar('\\'), QChar('/'));
+
+    if (!ownerDir.isEmpty())
+    {
+        const auto ownerRelativePath = QDir::toNativeSeparators(QDir(ownerDir).filePath(reference));
+        if (QFile::exists(ownerRelativePath))
+        {
+            return ownerRelativePath;
+        }
+    }
+
+    return GetProgramDataFilePath(std::move(reference));
+}
+
+inline QString ResolveConfigOwnedAsset(QString configFilePath, QString relativeReference)
+{
+    if (relativeReference.isEmpty())
+    {
+        return relativeReference;
+    }
+
+    if (relativeReference.startsWith(QStringLiteral(":/")) ||
+        QFileInfo(relativeReference).isAbsolute())
+    {
+        return relativeReference;
+    }
+
+    const QFileInfo configInfo(configFilePath);
+    const auto ownerDir = configInfo.exists() ? configInfo.dir().absolutePath() : GetConfigDir();
+    return ResolveAssetReference(std::move(relativeReference), ownerDir);
+}
+
+} // namespace fm
+
+#endif // UTIL__PATH_HELPERS_H_

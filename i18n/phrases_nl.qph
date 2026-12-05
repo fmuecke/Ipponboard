@@ -109,7 +109,7 @@
     <target>Doneer een biertje (of twee)</target>
 </phrase>
 <phrase>
-    <source>Tournaments are less work now</source>
+    <source>Competitions are less work now</source>
     <target>Toernooien zijn nu minder werk</target>
 </phrase>
 <phrase>
@@ -145,7 +145,7 @@
     <target>Bedankt voor het investeren van je tijd!</target>
 </phrase>
 <phrase>
-    <source>Manage Fight Categories</source>
+    <source>Manage Contest Categories</source>
     <target>Bewerk wedstrijdcategorieën</target>
 </phrase>
 <phrase>
@@ -427,10 +427,6 @@ Geldige velden zijn: %1</target>
     <target>Ctrl+O</target>
 </phrase>
 <phrase>
-    <source>Save</source>
-    <target>Opslaan</target>
-</phrase>
-<phrase>
     <source>Ctrl+S</source>
     <target>Ctrl+S</target>
 </phrase>
@@ -539,11 +535,11 @@ Geldige velden zijn: %1</target>
     <target>Printen</target>
 </phrase>
 <phrase>
-    <source>Fight Categories</source>
+    <source>Contest Categories</source>
     <target>Wedstrijd Categorieën</target>
 </phrase>
 <phrase>
-    <source>Manage fight categories</source>
+    <source>Manage contest categories</source>
     <target>Bewerk Wedstrijdcategorieën</target>
 </phrase>
 <phrase>
@@ -665,10 +661,6 @@ Geldige velden zijn: %1</target>
 <phrase>
     <source> (saved)</source>
     <target></target>
-</phrase>
-<phrase>
-    <source>Save</source>
-    <target>Opslaan</target>
 </phrase>
 <phrase>
     <source>Next</source>
@@ -843,7 +835,7 @@ Geldige velden zijn: %1</target>
     <target></target>
 </phrase>
 <phrase>
-    <source>Fight</source>
+    <source>Contest</source>
     <target></target>
 </phrase>
 <phrase>
@@ -1071,7 +1063,7 @@ Geldige velden zijn: %1</target>
     <target></target>
 </phrase>
 <phrase>
-    <source>Manage tournament modes</source>
+    <source>Manage competition modes</source>
     <target></target>
 </phrase>
 <phrase>
@@ -1131,7 +1123,7 @@ Geldige velden zijn: %1</target>
     <target></target>
 </phrase>
 <phrase>
-    <source>Fight Time</source>
+    <source>Contest Duration</source>
     <target></target>
 </phrase>
 <phrase>
@@ -1693,7 +1685,7 @@ Restoring defaults.</source>
     <target></target>
 </phrase>
 <phrase>
-    <source>Ok, start Single Tournament</source>
+    <source>Ok, start Single Competition</source>
     <target></target>
 </phrase>
 <phrase>
@@ -1701,7 +1693,7 @@ Restoring defaults.</source>
     <target></target>
 </phrase>
 <phrase>
-    <source>Ok, start Team Tournament</source>
+    <source>Ok, start Team Competition</source>
     <target></target>
 </phrase>
 <phrase>
@@ -1913,7 +1905,7 @@ Restoring defaults.</source>
     <target>Voorlegging</target>
 </phrase>
 <phrase>
-    <source>Fight Time</source>
+    <source>Contest Duration</source>
     <target>Vechttijd</target>
 </phrase>
 <phrase>
@@ -1973,7 +1965,7 @@ Restoring defaults.</source>
     <target>Welkom bij Ipponboard!</target>
 </phrase>
 <phrase>
-    <source>Ok, start Single Tournament</source>
+    <source>Ok, start Single Competition</source>
     <target>Oké, start een enkel toernooi</target>
 </phrase>
 </QPH>

@@ -34,10 +34,58 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
+
+      - name: Ensure clang-format
+        shell: pwsh
+        run: |
+          if (-not (Get-Command clang-format -ErrorAction SilentlyContinue)) {
+              if (Get-Command choco -ErrorAction SilentlyContinue) {
+                  choco install llvm --version=19.1.7 -y --no-progress
+              } else {
+                  throw "clang-format not found. Install LLVM clang-format 19 on the runner."
+              }
+          }
+
+      - name: Check formatting
+        shell: pwsh
+        run: ./scripts/check-format.ps1
+
+      - name: Install Qt6
+        uses: jurplel/install-qt-action@v4.4.1
+        id: install-qt
+        with:
+          aqtversion: '==3.3.*'
+          version: '6.9.2'
+          host: 'windows'
+          target: 'desktop'
+          arch: 'win64_msvc2022_64'
+          tools: 'tools_cmake'
+
+      - name: Init variables
+        shell: cmd
+        run: |
+          if defined Qt6_DIR (
+            set "QT_ROOT=%Qt6_DIR%"
+          ) else if defined Qt5_DIR (
+            set "QT_ROOT=%Qt5_DIR%"
+          ) else if defined QT_ROOT_DIR (
+            set "QT_ROOT=%QT_ROOT_DIR%"
+          ) else (
+            echo Qt installation path not found.
+            exit /b 1
+          )
+          echo set "IPPONBOARD_ROOT_DIR=${{ github.workspace }}" > %ENV_CFG%
+          echo set "QTDIR=%QT_ROOT%" >> %ENV_CFG%
+        env:
+          ENV_CFG: ${{ github.workspace }}/env_cfg.bat
+
+      - name: Create version info
+        shell: cmd
+        run: scripts/create-versioninfo.cmd ${{ github.workspace }}/base
 
       - name: Configure CMake
-        run: cmake -B ${{ env.build }}
+        run: cmake -S ${{ github.workspace }} -B ${{ env.build }} -G "Visual Studio 17 2022" -A x64
 
       # Build is not required unless generated source files are used
       # - name: Build CMake
@@ -54,7 +102,7 @@ jobs:
 
       # Upload SARIF file to GitHub Code Scanning Alerts
       - name: Upload SARIF to GitHub
-        uses: github/codeql-action/upload-sarif@v2
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: ${{ steps.run-analysis.outputs.sarif }}
 

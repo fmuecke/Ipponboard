@@ -5,90 +5,36 @@
 #ifndef BASE__PCH_H_
 #define BASE__PCH_H_
 
-/* Add C includes here */
+#include "pch_core.h"
 
 #if defined __cplusplus
-/* Add C++ includes here */
 
-//
-// STL
-//
-#include <iostream>
-#include <fstream>
-#include <vector>
-#include <array>
-#include <set>
-#include <map>
-#include <string>
-#include <algorithm>
-#include <functional>
-#include <utility>
-#include <memory>
-
-//
-// boost
-//
-#include <boost/utility.hpp>
-#define BOOST_MPL_CFG_NO_PREPROCESSED_HEADERS		// needed for msm
-#define BOOST_MPL_LIMIT_VECTOR_SIZE	50			// needed for msm
-#define BOOST_MPL_LIMIT_MAP_SIZE		50			// needed for msm
-#include <boost/msm/back/state_machine.hpp>
-#include <boost/msm/front/state_machine_def.hpp>
-
-
-//
-// QT
-//
-#pragma warning (disable: 4127)  // conditional expression is constant
-#include <QObject>
-#include <QString>
+#if defined(QT_WIDGETS_LIB)
+#pragma warning(disable : 4127) // conditional expression is constant
 #include <QApplication>
-#include <QPushButton>
-#include <QLabel>
-#include <QMessageBox>
-#include <QFileDialog>
-#include <QTimer>
-#include <QSound>
-#include <QFileInfo>
-#include <QtGui/QApplication>
-#include <QTranslator>
 #include <QComboBox>
-#include <QDesktopWidget>
-#include <QFontDialog>
-#include <QColorDialog>
-#include <QInputDialog>
-#include <QSettings>
-#include <QTimer>
-//#include <QSplashScreen>
-#include <QPainter>
-#include <QtGui>
-#include <QStringList>
-#include <QList>
-#include <QVector>
-#include <QSize>
-#include <QTime>
-#include <QFontDatabase>
-#include <QMenu>
+#include <QDesktopServices>
 #include <QDialog>
+#include <QFileDialog>
+#include <QGuiApplication>
+#include <QInputDialog>
+#include <QLabel>
+#include <QList>
 #include <QMainWindow>
-#include <QTableWidgetItem>
-#include <QtGui/QWidget>
-#include <QImage>
-#include <QResizeEvent>
-#include <QFont>
-#include <QAbstractItemModel>
-#include <QLineEdit>
+#include <QMenu>
+#include <QMessageBox>
 #include <QMouseEvent>
-#include <QFile>
-#include <QDir>
-#pragma warning (default: 4127)
-
-//
-// custom
-//
-//#include "../util/qstring_serialization.h"
-
+#include <QPainter>
+#include <QPushButton>
+#include <QResizeEvent>
+#if defined(QT_MULTIMEDIA_LIB)
+#include <QSoundEffect>
+#endif
+#include <QTableWidgetItem>
+#include <QWidget>
+#pragma warning(default : 4127)
+#endif
 
 #endif // __cplusplus
 
-#endif  // BASE__PCH_H_
+#endif // BASE__PCH_H_

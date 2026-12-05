@@ -1,43 +1,19 @@
-<p style="font-size:3em;text-align:center">Ipponboard</p>
-<p style="font-style:italic;text-align:center">The 🥋Judo Score Board</p>
-
-## Content
-
-- **[General](#general)**
-  - [License terms](#license-terms)
-  - [Acknowledgements](#acknowledgements)
-  - [System requirements](#system-requirements)
-  - [Version history](#version-history)
-  - [Feedback & contact](#feedback--contact)
-- **[Operation & Settings](#operation--settings)**
-  - [Displays](#displays)
-    - [Primary display](#primary-display)
-    - [Secondary/external display](#secondaryexternal-display)
-  - [Program settings](#program-settings)
-- **[Controlling Iponboard](#controlling-ipponboard)**
-  - [Gampad rocks!](#gampad-rocks)
-  - [Working with mouse, keyboard or gamepad](#working-with-mouse-keyboard-or-gamepad)
-  - [Awarding and undoing points](#awarding-and-undoing-points)
-  - [Reset display](#reset-display)
-  - [Start/stop main timer (*Hajime/Matte*)](#startstop-main-timer-hajimematte)
-  - [Start/stop hold timer (*Osaekomi/Toketa*)](#startstop-hold-timer-osaekomitoketa)
-  - [Reset hold timer](#reset-hold-timer)
-  - [Sono-mama/Yoshi](#sono-mamayoshi)
-- **[Troubleshooting](#troubleshooting)**
-  - [Preparing for dual screen operation](#preparing-for-dual-screen-operation)
-  - [Command line parameters](#command-line-parameters)
+---
+title: Ipponboard - User Manual
+subtitle: The 🥋 Judo Score Board
+---
 
 # General
 
 ## License terms
-  
+
 Ipponboard was written and developed by Florian Mücke.
 
-_Copyright © 2009-today Florian Mücke and [individual contibutors](https://github.com/fmuecke/Ipponboard/blob/main/CONTRIBUTORS.md)._
+_Copyright © 2009-2026 Florian Mücke and [individual contibutors](https://github.com/fmuecke/Ipponboard/blob/main/CONTRIBUTORS.md)._
 
 ### Ipponboard binaries
 
-- *Ipponboard may be used freely on any number of computers and the program may be passed on to third parties in unchanged form free of charge.*
+- _Ipponboard may be used freely on any number of computers and the program may be passed on to third parties in unchanged form free of charge._
 - The binaries of the Ipponboard project are released under the following license: [Attribution-NoDerivs 3.0 Unported](http://creativecommons.org/licenses/by-nd/3.0/)
 
 ### Ipponboard source code
@@ -47,24 +23,17 @@ _Copyright © 2009-today Florian Mücke and [individual contibutors](https://git
 
 ### Third-party components
 
-
 Ipponboard uses the following third-party components, which are licensed under the specified types. All license files are also stored in the `licenses` folder of the Ipponboard installation path.
 
 - **[Qt Framework](http://www.qtproject.org)**
-  - Licensed under [LGPLv3 with Exception](licenses/Qt5/LICENSE.GPL3-EXCEPT).
-  - Source code can be obtained from [https://download.qt.io/archive/qt/5.15](https://download.qt.io/archive/qt/5.15/).
+  - Licensed under [LGPLv3 with Exception](licenses/Qt6/LICENSE.GPL3-EXCEPT).
+  - Source code can be obtained from [https://download.qt.io/official_releases/qt/6.9](https://download.qt.io/official_releases/qt/6.9/).
   - No modifications were made to the Qt source code.
   - This application dynamically links to the Qt libraries. You have the freedom to replace the Qt libraries used by this application with your own modified versions.
-  - For more details, refer to the [LGPL v3](licenses/Qt5/LICENSE) license text included in the `licenses` folder or available online at [https://www.gnu.org/licenses/lgpl-3.0.html](https://www.gnu.org/licenses/lgpl-3.0.html).
-
-- **[Boost C++ libraries](http://www.boost.org)**
-  - Licensed under [Boost Software License](licenses/boost/LICENSE_1_0.txt).
+  - For more details, refer to the [LGPL v3](licenses/Qt6/LICENSE) license text included in the `licenses` folder or available online at [https://www.gnu.org/licenses/lgpl-3.0.html](https://www.gnu.org/licenses/lgpl-3.0.html).
 
 - **Microsoft Visual C++ CRT**
   - Licensed under [Visual Studio 2013 Redistributables License](licenses/MSVC/redist.txt).
-
-- **[JsonCpp](https://github.com/open-source-parsers/jsoncpp)** by Baptiste Lepilleur
-  - Licensed under [MIT License](licenses/jsoncpp/LICENSE).
 
 - **Sound files**
   - Created for Ipponboard from different samples; see [Attribution.txt](sounds/attribution.txt)
@@ -85,17 +54,16 @@ My special thanks go to the following people who contributed significantly to it
 
 - Heini Schäfer - for the idea, the incentive, the criticism and the know-how
 - My wife Anja for her patience
-- Christophe Henry - for 'boost::msm
-- as well as the following clubs for trust and feedback: 
-  *TSV Königsbrunn, Post SV Telekom Augsburg, TSV Peiting, TSV München-Grosshadern, 
- DJK Ingolstadt, PSV München, TSV Mainburg*, and many more.
+- as well as the following clubs for trust and feedback:
+  _TSV Königsbrunn, Post SV Telekom Augsburg, TSV Peiting, TSV München-Grosshadern,
+  DJK Ingolstadt, PSV München, TSV Mainburg_, and many more.
 
 ## System requirements
 
 To use the competition display the following hardware and software requirements apply:
 
 - Computer with at least Windows 7 with external monitor connection (preferably
- a laptop)
+  a laptop)
 - TV or large computer screen for secondary display
 - connection cable computer &rarr; secondary screen
 - Optional:
@@ -104,16 +72,16 @@ To use the competition display the following hardware and software requirements 
 
 ## Version history
 
-- The latest version of this manual can be found on the [GitHub](https://github.com/fmuecke/Ipponboard/blob/main/doc/USER_MANUAL_EN.md). 
+- The latest version of this manual can be found on the [GitHub](https://github.com/fmuecke/Ipponboard/blob/main/doc/USER_MANUAL_EN.md).
 - Information about the changes (changes, bugfixes) of the latest versions can be found on the following page: [Changes](CHANGELOG.html)
 
 ## Feedback & contact
 
-> *Your opinion counts!*
+> _Your opinion counts!_
 
 I think that the display system is pretty great,
 it's certainly not flawless, and in one or two places it's still
-or other corner it is not perfect yet. *Please help us to improve it!
+or other corner it is not perfect yet. \*Please help us to improve it!
 
 - Bring your ideas and suggestions
 - Try it out in your club
@@ -122,49 +90,48 @@ or other corner it is not perfect yet. *Please help us to improve it!
 
 Questions or suggestions for improvement may be directed to:
 
-- Homepage: <https://ipponboard.koe-judo.de> 
-- Issues and bug tracker: [https://github.com/fmuecke/Ipponboard/issues](https://github.com/fmuecke/Ipponboard/issues)  
-- E-Mail: [ipponboardinfo ât gmail.com](mailto:ipponboardinfo@gmail.com)  
+- Homepage: <https://ipponboard.koe-judo.de>
+- Issues and bug tracker: [https://github.com/fmuecke/Ipponboard/issues](https://github.com/fmuecke/Ipponboard/issues)
+- E-Mail: [ipponboardinfo ât gmail.com](mailto:ipponboardinfo@gmail.com)
 
 # Operation & Settings
 
-Ipponboard is an advanced display system for managing fight time time and points, designed specifically for judo competition. During the development, special attention has been and will be paid to:
-  
+Ipponboard is an advanced display system for managing contest time time and points, designed specifically for judo competition. During the development, special attention has been and will be paid to:
+
 - Excellent readability
 - Easy handling
 - Uncomplicated use
 
-The program is basically operated from a PC (laptop) and controlled with mouse or gamepad. Ipponboard manages two displays, an external one for the the fighters/supervisors/audience and one for the timekeepers. The display of the timekeeper is mirrored, so that it can be better assigned to the fighters.
+The program is basically operated from a PC (laptop) and controlled with mouse or gamepad. Ipponboard manages two displays, an external one for the the athletes/supervisors/audience and one for the timekeepers. The display of the timekeeper is mirrored, so that it can be better assigned to the athletes.
 
 ## Displays
 
-Ipponboard uses two customized displays to provide the best possible comfort for the operators on one side and the fighters/referees and spectators on the other.
+Ipponboard uses two customized displays to provide the best possible comfort for the operators on one side and the athletes/referees and spectators on the other.
 
 Each display consists mainly of five areas:
 
-- Fight time: this is located at the bottom of the display. If the fight is interrupted the fight time is displayed in red, otherwise in yellow.
-- Scores: The scores are grouped on the side of the respective fighter and in the respective color combination (white on blue or black on white).
+- Contest time/duration: this is located at the bottom of the display. If the contest is interrupted the contest time is displayed in red, otherwise in yellow.
+- Scores: The scores are grouped on the side of the respective athlete and in the respective color combination (white on blue or black on white).
 - Penalties are symbolized by red dots
-- Holding time 
-- Fight information (mat number, current weight class)
-- Names of the fighters
+- Holding time
+- Contest information (mat number, current weight class)
+- Names of the athletes
 
 ### Primary display
 
 The primary display serves as the central control unit for the Ipponboard operator. On it all information is available and adjustable:
 
-- Start/stop/(reset) fight and hold time
-- Reset fight
-- change names of fighters
+- Start/stop/(reset) contest and hold time
+- Reset contest
+- change names of athletes
 - Set/reset scores
-- change fight information (mat number, current weight class)
+- change contest information (mat number, current weight class)
 
 ![Primary display](images/main-screen-EN.png)
-Whizzard of Oz.
 
 ### Secondary/external display
 
-In contrast to the primary display, the secondary display shows only those details that are details that are essential for the fight:
+In contrast to the primary display, the secondary display shows only those details that are details that are essential for the contest:
 
 - Only the scores up to Waza-ari (Ippon is superimposed flashing)
 - Only the active penalties
@@ -172,7 +139,7 @@ In contrast to the primary display, the secondary display shows only those detai
 
 In addition, the secondary display does not respond to mouse input.
 
-> Tip:* The secondary display can be (de)activated via the hotkey `F2`.
+> Tip:\* The secondary display can be (de)activated via the hotkey `F2`.
 
 Whether the second display should be shown immediately at program start or on which screen or on which screen it should be displayed, can be defined in the program settings.
 
@@ -182,11 +149,11 @@ How to configure the computer for dual view operation can be found in the append
 
 ## Program settings
 
-The program settings can be found in the application menu under *Settings*. They provide access to various general options for customizing the program:
+The program settings can be found in the application menu under _Settings_. They provide access to various general options for customizing the program:
 
 - Configure secondary display
 - Change colors and font for info area
-- Change colors for fighters/ratings
+- Change colors for athletes/ratings
 - Select sound file for timekeeper table signal
 
 ![General setting dialog](images/settings_general-EN.png)
@@ -208,19 +175,19 @@ Even if the control by mouse is very intuitive and catchy, my experiences have s
 
 ## Gampad rocks!
 
-1. *Everything under control*
+1. _Everything under control_
 
-    With a standard USB gamepad, all essential functions can be accessed at the touch of a button - whether it's the hold display, fight time, scores or penalties. The left hand is responsible for the left fighter and the right hand for the right.
+   With a standard USB gamepad, all essential functions can be accessed at the touch of a button - whether it's the hold display, contest time, scores or penalties. The left hand is responsible for the left athlete (side A) and the right hand for the right (side B).
 
-2. *Full concentration on the fight*.
+2. _Full concentration on the contest_.
 
    The eye does not have to constantly switch back and forth between the scoreboard and the mat. Scores can be entered directly and there is no need to constantly search for the mouse pointer and awkwardly move it to the score symbol. A press of a button and an occasional cursory check is all that is needed.
 
-3. *Lean back and relax*.
+3. _Lean back and relax_.
 
    The best thing about it: you can lean back on your chair instead of sitting concentrated and tense in front of the mouse.
 
-4. *Coolness factor*
+4. _Coolness factor_
 
    For youth use, don't underestimate the "coolness factor" - everyone really wants to operate like this!
 
@@ -228,95 +195,95 @@ Even if the control by mouse is very intuitive and catchy, my experiences have s
 
 - 🐭**Mouse**: The program can be controlled completely with the mouse. All that is required is to click on the respective fields in the primary (embedded) display or on the corresponding buttons in the user interface.
 
-- ⌨️**Keyboard**: Almost everything in Ipponboard can be accessed by keyboard. The assignment of the individual buttons can be viewed in the [*Settings &rarr; Preferences*](#program-settings) menu.
+- ⌨️**Keyboard**: Almost everything in Ipponboard can be accessed by keyboard. The assignment of the individual buttons can be viewed in the [_Settings &rarr; Preferences_](#program-settings) menu.
 
-- 🎮 **Gamepad**: Ipponboard was specially designed with gamepad use in mind. The button layout can be configured in the [*Settings &rarr; Preferences*](#program-settings) menu. The default configuration is as follows:
-  
+- 🎮 **Gamepad**: Ipponboard was specially designed with gamepad use in mind. The button layout can be configured in the [_Settings &rarr; Preferences_](#program-settings) menu. The default configuration is as follows:
+
   ![Gamepad button layout](images/gamepad_layout-EN.jpg)
 
 ## Awarding and undoing points
 
-Using the *mouse* 🐭:
+Using the _mouse_ 🐭:
 
 - In order to assign points or take them back, you only have to click in the respective field. The following applies:
 
-  Mouse Button | Action
-  ----- | ------
-  left | give score
-  right | cancel score
+  | Mouse Button | Action       |
+  | ------------ | ------------ |
+  | left         | give score   |
+  | right        | cancel score |
 
-Using the *gamepad* 🎮:
+Using the _gamepad_ 🎮:
 
-- Points are awarded using the two analog sticks. For the *blue* fighter, the following directions correspond to the respective points:
+- Points are awarded using the two analog sticks. For the _side A_ (blue), the following directions correspond to the respective points:
 
   ![Gamepad button layout](images/Analogstick.png)
-  
-   Score | Button
-  ---------------- | -----
-   Ippon + | &uarr; up
-   Ippon - | &darr; down
-   Waza-ari + | &nearr; top right
-   Waza-ari - | &swarr; down left
-   Yuko + | &rarr; right
-   Yuko - | &larr; left
-   Shido + | &nwarr; left up
-   Shido - | &searr; right bottom
-   Hansokumake toggle | press stick
 
-  For the *white* fighter the directions are simply mirrored.
+  | Score              | Button               |
+  | ------------------ | -------------------- |
+  | Ippon +            | &uarr; up            |
+  | Ippon -            | &darr; down          |
+  | Waza-ari +         | &nearr; top right    |
+  | Waza-ari -         | &swarr; down left    |
+  | Yuko +             | &rarr; right         |
+  | Yuko -             | &larr; left          |
+  | Shido +            | &nwarr; left up      |
+  | Shido -            | &searr; right bottom |
+  | Hansokumake toggle | press stick          |
 
-- *Caution:* Please pay attention to how the respective axes of the gamepad are configured. You may have to invert them in the settings.
-- *Tip:* To find out how the respective gamepad is aligned, you can use the included program `GamepadDemo.exe`. There you can see how the respective axes are aligned and how the buttons are numbered internally.
+  For the _side B_ (white) the directions are simply mirrored.
+
+- _Caution:_ Please pay attention to how the respective axes of the gamepad are configured. You may have to invert them in the settings.
+- _Tip:_ To find out how the respective gamepad is aligned, you can use diagnostics mode in on the settings page. There you can see how the respective axes are aligned and how the buttons are numbered internally.
 
 ## Reset display
 
-Using the *mouse*:
+Using the _mouse_:
 
-- Use the *Reset* button of the user interface.
+- Use the _Reset_ button of the user interface.
 
-Using the *gamepad* 🎮:
+Using the _gamepad_ 🎮:
 
 - To reset all values, the buttons defined for this purpose must be pressed simultaneously. Default is `button 1 + button 4`.
 
-## Start/stop main timer (*Hajime/Matte*)
+## Start/stop main timer (_Hajime/Matte_)
 
-Using the *mouse* 🐭:
+Using the _mouse_ 🐭:
 
-- The fight time can be started (yellow) and stopped (red) with a left click.
+- The contest time can be started (yellow) and stopped (red) with a left click.
 
-Using the *gamepad* 🎮:
+Using the _gamepad_ 🎮:
 
 - The main time is started or stopped using the `down` button of the gamepad's control pad.
 
-## Start/stop hold timer (*Osaekomi/Toketa*)
+## Start/stop hold timer (_Osaekomi/Toketa_)
 
-Using the *mouse* 🐭:
+Using the _mouse_ 🐭:
 
 - To start the hold time, click on the "00" field next to the hourglass. The hold will be displayed automatically for blue at first. Using the context menu of this field (right click), the hold can then be assigned to white, if necessary.
 - Clicking the field again with the left mouse button stops the hold time.
-- The time is now displayed until either a hold is triggered again, or the main time runs again after stopping (=*Hajime*).
+- The time is now displayed until either a hold is triggered again, or the main time runs again after stopping (=_Hajime_).
 
-Using the *gamepad* 🎮:
+Using the _gamepad_ 🎮:
 
-- The hold time is set by pressing the rear upper fire button (`button 7` and `button 8`). Thereby the left one is for the blue fighter and the right one for the white fighter. The button mapping can be changed via the settings.
-- Pressing the hold key again will stop the hold (*Toketa*).
-- If the button for the other fighter is pressed, it can be switched and the hold will then apply to that fighter.
+- The hold time is set by pressing the rear upper fire button (`button 7` and `button 8`). Thereby the left one is for the side A (blue) and the right one for the side B (white). The button mapping can be changed via the settings.
+- Pressing the hold key again will stop the hold (_Toketa_).
+- If the button for the other side is pressed, it can be switched and the hold will then apply to that side.
 
 ## Reset hold timer
 
-Using the *mouse* 🐭:
+Using the _mouse_ 🐭:
 
 - Right click on the respective hold timer (you might want to stop the timer first)
 
-Using the *gamepad* 🎮:
+Using the _gamepad_ 🎮:
 
 - This is done with the rear lower fire keys.
 
-*Nice to know:* The first version could reset the time automatically on *Hajime* or resume on *Osaekomi*. Since this does not necessarily correspond to the usual behavior of a display, the behavior has been changed so that the hold time can and must be reset manually.
+_Nice to know:_ The first version could reset the time automatically on _Hajime_ or resume on _Osaekomi_. Since this does not necessarily correspond to the usual behavior of a display, the behavior has been changed so that the hold time can and must be reset manually.
 
-## *Sono-mama/Yoshi*
+## _Sono-mama/Yoshi_
 
-For *Sono-mama* you have to signal *Matte* during a hold. The hold time is then marked in gray (paused). By pressing the respective hold button, the hold can be resumed (*Yoshi*).
+For _Sono-mama_ you have to signal _Matte_ during a hold. The hold time is then marked in gray (paused). By pressing the respective hold button, the hold can be resumed (_Yoshi_).
 
 ![Sono-mama control diagram](images/osaekomi-flow-EN.png)
 
@@ -326,13 +293,13 @@ For *Sono-mama* you have to signal *Matte* during a hold. The hold time is then 
 
 When configuring the second screen on the computer, the following points must be points must be strictly followed:
 
-- *Expand desktop*
+- _Expand desktop_
 
-    So that the second screen can be used in the program, it must be it must be configured as an extended desktop. The resolution resolution is not important, it will be detected by the program and the content is scaled accordingly. If the display on the second monitor is not correct, it can also be set manually in the program settings manually. This requires a restart of the program.
+  So that the second screen can be used in the program, it must be it must be configured as an extended desktop. The resolution resolution is not important, it will be detected by the program and the content is scaled accordingly. If the display on the second monitor is not correct, it can also be set manually in the program settings manually. This requires a restart of the program.
 
-- *Turn off interference*
+- _Turn off interference_
 
-   Please make sure that the computer does not automatically go to sleep (standby) automatically goes to sleep (standby) or the screen saver turns on. screen saver turns on. This can be avoided with newer newer computer models by switching them to presentation mode. presentation mode.
+  Please make sure that the computer does not automatically go to sleep (standby) automatically goes to sleep (standby) or the screen saver turns on. screen saver turns on. This can be avoided with newer newer computer models by switching them to presentation mode. presentation mode.
 
 ## Command line parameters
 
@@ -345,6 +312,5 @@ Options:
   -v, --version   Displays version information.
   --mode <mode>   Selects starting mode: single|team|ask.
 ```
-
 
 [Back to the top &uarr;](#content)

@@ -2,44 +2,50 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE.txt file.
 
-#include "../util/catch2/catch.hpp"
-#include "../util/json.hpp"
-#include "../util/jsoncpp/json.cpp"
+#include "TestDataPaths.h"
 
-TEST_CASE("[json] read file")
-{
-	try
-	{
-        auto value1 = fm::Json::ReadFile("TestData/utf8_with_bom.json");
-        auto value2 = fm::Json::ReadFile("TestData/utf8.json");
+#include <QByteArray>
+#include <QFile>
+#include <QJsonDocument>
+#include <QJsonParseError>
+#include <catch2/catch_test_macros.hpp>
 
-		REQUIRE(value1.toStyledString() == value2.toStyledString());
-	}
-	catch (std::exception const& e)
-	{
-		REQUIRE(e.what() == 0);
-	}
-}
-
-TEST_CASE("[json] write file")
+namespace
 {
 
-}
-
-TEST_CASE("[json] read string")
+[[nodiscard]] QJsonDocument readJsonDocument(const QString& relativePath)
 {
-	auto str = "[{\"string\": \"Florian Mücke\", \"int\": 300, \"double\": 3.1415, 	\"array\": [1,2,3,4,5] }]";
+    const auto absolutePath = Ipponboard::TestSupport::ResolveTestDataPath(relativePath);
+    QFile file(absolutePath);
+    REQUIRE(file.open(QIODevice::ReadOnly));
 
-	try
-	{
-		auto value1 = fm::Json::ReadString(str);
-        auto value2 = fm::Json::ReadFile("TestData/utf8.json");
+    QJsonParseError parseError{};
+    const auto document = QJsonDocument::fromJson(file.readAll(), &parseError);
+    REQUIRE(parseError.error == QJsonParseError::NoError);
 
-		REQUIRE(value1.toStyledString() == value2.toStyledString());
-	}
-	catch (std::exception const& e)
-	{
-		REQUIRE(e.what() == 0);
-	}
+    return document;
 }
 
+} // namespace
+
+TEST_CASE("[json] read file with BOM")
+{
+    const auto bomDoc = readJsonDocument(QStringLiteral("utf8_with_bom.json"));
+    const auto plainDoc = readJsonDocument(QStringLiteral("utf8.json"));
+
+    REQUIRE(bomDoc.toJson(QJsonDocument::Indented) == plainDoc.toJson(QJsonDocument::Indented));
+}
+
+TEST_CASE("[json] parse string")
+{
+    const QByteArray jsonBytes("[{\"string\": \"Florian Mücke\", \"int\": 300, \"double\": 3.1415, "
+                               "\"array\": [1,2,3,4,5]}]");
+
+    QJsonParseError parseError{};
+    const auto fromString = QJsonDocument::fromJson(jsonBytes, &parseError);
+    REQUIRE(parseError.error == QJsonParseError::NoError);
+
+    const auto fromFile = readJsonDocument(QStringLiteral("utf8.json"));
+
+    REQUIRE(fromString.toJson(QJsonDocument::Indented) == fromFile.toJson(QJsonDocument::Indented));
+}

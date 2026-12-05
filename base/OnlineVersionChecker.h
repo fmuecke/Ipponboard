@@ -6,38 +6,43 @@
 #define UPDATER_H
 
 #include <QString>
+#include <functional>
+
+class QObject;
 
 class OnlineVersionChecker
 {
-public:
+  public:
+    OnlineVersionChecker();
 
-	OnlineVersionChecker();
+    enum class State
+    {
+        Empty = 0,
+        UpToDate,
+        NewerAvailable,
+        NewerThanOnlineAvailable
+    };
 
-	enum class State
-	{
-		Empty = 0,
-		UpToDate,
-		NewerAvailable,
-		NewerThanOnlineAvailable
-	};
+    struct OnlineVersion
+    {
+        QString version;
+        QString infoUrl;
+        QString downloadUrl;
+        QString changes_de;
+        QString changes_en;
+        State state{ State::Empty };
+    };
 
-	struct OnlineVersion
-	{
-		QString version;
-		QString infoUrl;
-		QString downloadUrl;
-		QString changes_de;
-		QString changes_en;
-		State state;
-	};
+    using VersionCheckCallback = std::function<void(OnlineVersion)>;
 
-	static OnlineVersion CheckOnlineVersion();
+    static OnlineVersion CheckOnlineVersion();
+    static void CheckOnlineVersionAsync(QObject* context, VersionCheckCallback callback);
 
-	static QString get_version_document(QString url);
-	static OnlineVersion parse_version_document(QString jsonDoc);
+    static QString get_version_document(QString url);
+    static OnlineVersion parse_version_document(QString jsonDoc);
 
-	static const QString VersionDocumentUrl;
-	static const QString ProjectReleasesUrl;
+    static const QString VersionDocumentUrl;
+    static const QString ProjectReleasesUrl;
 };
 
 #endif // UPDATER_H
