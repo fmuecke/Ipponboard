@@ -101,8 +101,8 @@
     <message>
         <source>Use valid specifiers and some kind of separator (;,:|/ etc.)
 Valid specifiers are: %1</source>
-        <translation>Bitte gültige Spezifiatoren und beliebige Separatoren (;,:|/ etc.) verwenden.
-Mögliche Spezifikatorens sind: %1</translation>
+        <translation>Bitte gültige Spezifikatoren und beliebige Separatoren (;,:|/ etc.) verwenden.
+Mögliche Spezifikatoren sind: %1</translation>
     </message>
     <message>
         <source>Weight</source>
@@ -141,7 +141,7 @@ Mögliche Spezifikatorens sind: %1</translation>
     </message>
     <message>
         <source>Note: club changes become visible after restarting Ipponboard</source>
-        <translation>Hinweis: Änderungen sind erst nach Ippoboard-Neustart sichtbar</translation>
+        <translation>Hinweis: Änderungen sind erst nach Ipponboard-Neustart sichtbar</translation>
     </message>
     <message>
         <source>PNG files (*.png);;Image files (*.png *.xpm *.jpg)</source>
@@ -392,7 +392,7 @@ Mögliche Spezifikatorens sind: %1</translation>
     </message>
     <message>
         <source>Captured axis code %1.</source>
-        <translation>Axen-Code %1 aufgezeichnet.</translation>
+        <translation>Achsen-Code %1 aufgezeichnet.</translation>
     </message>
     <message>
         <source>Captured raw code %1.</source>
@@ -432,7 +432,7 @@ Mögliche Spezifikatorens sind: %1</translation>
     </message>
     <message>
         <source>Move the desired axis on the controller.</source>
-        <translation>Bewege die gewünschte Axe auf dem Controller.</translation>
+        <translation>Bewege die gewünschte Achse auf dem Controller.</translation>
     </message>
     <message>
         <source>Neutral</source>
@@ -500,11 +500,11 @@ Mögliche Spezifikatorens sind: %1</translation>
     </message>
     <message>
         <source>Press Capture to record a button or axis code.</source>
-        <translation>Drücke Aufzeichnen, um einen Knopf- oder Axecode aufzuzeichnen.</translation>
+        <translation>Drücke Aufzeichnen, um einen Knopf- oder Achsencode aufzuzeichnen.</translation>
     </message>
     <message>
         <source>Press the desired button on the controller.</source>
-        <translation>Drücke den gewüschten Knopd auf dem Controller.</translation>
+        <translation>Drücke den gewüschten Knopf auf dem Controller.</translation>
     </message>
     <message>
         <source>Prev contest</source>
@@ -598,7 +598,7 @@ Mögliche Spezifikatorens sind: %1</translation>
     </message>
     <message>
         <source>&amp;Info Header</source>
-        <translation>&amp;Info-Titelzeitle</translation>
+        <translation>&amp;Info-Titelzeile</translation>
     </message>
     <message>
         <source>&amp;Manage</source>
@@ -802,7 +802,7 @@ Mögliche Spezifikatorens sind: %1</translation>
     </message>
     <message>
         <source>Reset Scores</source>
-        <translation>Punktestand zurücksetzten</translation>
+        <translation>Punktestand zurücksetzen</translation>
     </message>
     <message>
         <source>Reset all clocks and scores</source>
