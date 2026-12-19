@@ -2,15 +2,15 @@
 
 I'm really glad you're reading this, because we need volunteer developers to help this project stay alive.
 
-You can conribute to Ipponboard in lots of different ways:
+You can contribute to Ipponboard in lots of different ways:
 
 - Report bugs and discuss issues
 - Test the program
 - Contribute code
-- Specify requiremens (e.g. new or different rule sets)
+- Specify requirements (e.g., new or different rule sets)
 - Submit club logos and information
 
-I want you to be able contribute your ideas and input that you're exited about. So, don't hesitate and get in contact.
+I want you to be able to contribute your ideas and input that you're excited about. So, don't hesitate and get in contact.
 
 ## Building Ipponboard
 
@@ -19,7 +19,7 @@ Please refer to the [HOW_TO_BUILD](HOW_TO_BUILD.md) document to get you started.
 ## Submitting changes
 
 - Please use [pull requests](http://help.github.com/pull-requests/) with a clear list of what you've done.
-- Please follow our coding conventions (below)
+- Please follow our coding conventions (below).
 - Make sure all of your commits are atomic (one feature per commit).
 - Always write a clear log message for your commits. One-line messages are fine for small changes, but bigger changes should look like this:
 
